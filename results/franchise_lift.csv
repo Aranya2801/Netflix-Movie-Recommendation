@@ -1,0 +1,13 @@
+a,b,co,expected,lift,lift_percentile_among_all_pairs
+The Lord of the Rings: The Fellowship of the Ring,The Lord of the Rings: The Two Towers,77,36.9,2.087,93.1
+The Lord of the Rings: The Fellowship of the Ring,The Lord of the Rings: The Return of the King,207,223.82,0.925,19.7
+The Lord of the Rings: The Two Towers,The Lord of the Rings: The Return of the King,40,36.19,1.105,33.5
+Star Wars: Episode IV - A New Hope,Star Wars: Episode V - The Empire Strikes Back,17,15.58,1.091,31.8
+Star Wars: Episode V - The Empire Strikes Back,Star Wars: Episode VI - Return of the Jedi,16,8.17,1.958,90.5
+Star Wars: Episode IV - A New Hope,Star Wars: Episode VI - Return of the Jedi,5,2.92,1.71,80.3
+The Godfather,The Godfather: Part II,3,1.94,1.547,69.8
+Harry Potter 1,Harry Potter 2,43,9.27,4.641,99.9
+The Dark Knight,The Dark Knight Rises,37,24.16,1.532,69.0
+Alien,Aliens,0,0.4,0.0,0.0
+Avengers: Infinity War,Avengers: Endgame,0,0.85,0.0,0.0
+Once Upon a Time in the West,Once Upon a Time in America,14,8.22,1.702,79.9

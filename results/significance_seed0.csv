@@ -1,0 +1,5 @@
+a,b,mean_diff_NDCG@10,p_value
+RP3beta,EASE,0.00075,0.55000
+RP3beta,MostPop,0.02408,0.00000
+AssocRules,MostPop,0.01829,0.00000
+Hybrid,EASE,0.00000,1.00000

@@ -1,0 +1,2118 @@
+a,b,co,expected,lift,genre_jaccard
+12 Angry Men,2001: A Space Odyssey,8,9.4873,0.8432,0.0000
+12 Angry Men,Apocalypse Now,16,18.5156,0.8641,0.3333
+12 Angry Men,Avengers: Infinity War,16,14.7666,1.0835,0.0000
+12 Angry Men,Back to the Future,69,44.3763,1.5549,0.0000
+12 Angry Men,Bicycle Thieves,4,5.4323,0.7363,0.5000
+12 Angry Men,Billa,76,54.7052,1.3893,0.2500
+12 Angry Men,Black Panther,30,27.2378,1.1014,0.0000
+12 Angry Men,Braveheart,32,24.7130,1.2949,0.2500
+12 Angry Men,Capernaum,24,19.3572,1.2398,0.5000
+12 Angry Men,Captain America,7,7.8041,0.8970,0.0000
+12 Angry Men,Casablanca,52,46.3655,1.1215,0.2500
+12 Angry Men,Cinema Paradiso,15,11.7062,1.2814,0.3333
+12 Angry Men,City Lights,6,5.5088,1.0892,0.2500
+12 Angry Men,City of God,14,15.2256,0.9195,1.0000
+12 Angry Men,Comedy Nights with Kapil,50,37.7198,1.3256,0.0000
+12 Angry Men,Dangal,4,6.5034,0.6151,0.2500
+12 Angry Men,Django Unchained,5,6.2739,0.7970,0.3333
+12 Angry Men,Fantastic Beasts: The Crimes of Grindelwald,14,10.9410,1.2796,0.0000
+12 Angry Men,Fight Club,10,12.0122,0.8325,0.5000
+12 Angry Men,Game of Thrones,8,8.9518,0.8937,0.2000
+12 Angry Men,Gladiator,21,15.2256,1.3793,0.2500
+12 Angry Men,Hara-Kiri,16,13.8485,1.1554,0.2500
+12 Angry Men,Harry Potter 1,9,8.9518,1.0054,0.0000
+12 Angry Men,Harry Potter 2,35,45.2179,0.7740,0.0000
+12 Angry Men,High and Low,11,5.3558,2.0539,0.6667
+12 Angry Men,Inception,72,56.3119,1.2786,0.0000
+12 Angry Men,Inglourious Basterds,8,6.1974,1.2909,0.2500
+12 Angry Men,Interstellar,44,28.3090,1.5543,0.2500
+12 Angry Men,It's a Wonderful Life,42,30.0687,1.3968,0.2500
+12 Angry Men,Joker,11,6.0444,1.8199,0.6667
+12 Angry Men,Kanan Gill Comedy,15,16.9089,0.8871,0.0000
+12 Angry Men,Léon: The Professional,28,17.9035,1.5639,0.6667
+12 Angry Men,Modern Times,33,17.2914,1.9085,0.3333
+12 Angry Men,Once Upon a Time in America,20,14.7666,1.3544,1.0000
+12 Angry Men,Once Upon a Time in the West,29,24.3304,1.1919,0.0000
+12 Angry Men,One Flew Over the Cuckoo's Nest,18,15.3787,1.1705,0.5000
+12 Angry Men,Parasite,24,26.8553,0.8937,0.3333
+12 Angry Men,Princess Mononoke,13,12.0122,1.0822,0.0000
+12 Angry Men,Prison Break,33,34.3533,0.9606,0.6667
+12 Angry Men,Psycho,14,15.6082,0.8970,0.0000
+12 Angry Men,Pulp Fiction,126,102.3714,1.2308,1.0000
+12 Angry Men,Rear Window,1,5.2027,0.1922,0.0000
+12 Angry Men,Saaho,12,11.4001,1.0526,0.0000
+12 Angry Men,Schindler's List,43,28.8446,1.4907,0.2500
+12 Angry Men,Se7en,17,19.1277,0.8888,0.6667
+12 Angry Men,Seven Samurai,18,12.7773,1.4087,0.3333
+12 Angry Men,Spider-Man: Into the Spider-Verse,10,7.5746,1.3202,0.0000
+12 Angry Men,Star Wars: Episode IV - A New Hope,12,15.6082,0.7688,0.0000
+12 Angry Men,Star Wars: Episode V - The Empire Strikes Back,58,43.6111,1.3299,0.0000
+12 Angry Men,Star Wars: Episode VI - Return of the Jedi,6,8.1867,0.7329,0.0000
+12 Angry Men,Taare Zameen Par,4,5.2792,0.7577,0.3333
+12 Angry Men,Terminator 2: Judgment Day,5,6.5799,0.7599,0.0000
+12 Angry Men,The Dark Knight,180,136.5718,1.3180,0.6667
+12 Angry Men,The Dark Knight Rises,18,7.7276,2.3293,0.3333
+12 Angry Men,The Departed,49,29.3036,1.6721,0.6667
+12 Angry Men,The Godfather: Part II,38,35.7305,1.0635,1.0000
+12 Angry Men,"The Good, the Bad and the Ugly",40,45.9065,0.8713,0.0000
+12 Angry Men,The Great Dictator,7,5.1262,1.3655,0.2500
+12 Angry Men,The Green Mile,7,10.0229,0.6984,0.6667
+12 Angry Men,The Hunt,5,6.8860,0.7261,0.5000
+12 Angry Men,The Intouchables,105,78.5766,1.3363,0.2500
+12 Angry Men,The Lion King,45,39.2500,1.1465,0.2500
+12 Angry Men,The Lives of Others,14,12.9303,1.0827,0.3333
+12 Angry Men,The Lord of the Rings,47,41.0098,1.1461,0.2000
+12 Angry Men,The Lord of the Rings: The Fellowship of the Ring,114,99.8466,1.1418,0.2000
+12 Angry Men,The Lord of the Rings: The Return of the King,100,97.9338,1.0211,0.2000
+12 Angry Men,The Lord of the Rings: The Two Towers,18,16.1438,1.1150,0.2000
+12 Angry Men,The Pianist,71,54.4757,1.3033,0.2500
+12 Angry Men,The Prestige,20,13.1599,1.5198,0.2500
+12 Angry Men,The Shawshank Redemption,50,49.9615,1.0008,0.5000
+12 Angry Men,The Shining,7,5.2027,1.3454,0.3333
+12 Angry Men,The Silence of the Lambs,124,102.9070,1.2050,0.6667
+12 Angry Men,The Usual Suspects,15,12.9303,1.1601,0.6667
+12 Angry Men,The Wolf of Wall Street,6,8.1101,0.7398,0.2500
+12 Angry Men,Toy Story,20,18.2861,1.0937,0.0000
+12 Angry Men,Whiplash,57,75.6692,0.7533,0.3333
+12 Angry Men,Witness for the Prosecution,27,17.4445,1.5478,0.6667
+12 Angry Men,Your Name,2,5.2027,0.3844,0.2500
+2001: A Space Odyssey,Back to the Future,10,9.6369,1.0377,0.6667
+2001: A Space Odyssey,Billa,11,11.8799,0.9259,0.0000
+2001: A Space Odyssey,Black Panther,2,5.9150,0.3381,0.6667
+2001: A Space Odyssey,Braveheart,16,5.3667,2.9813,0.0000
+2001: A Space Odyssey,Casablanca,11,10.0689,1.0925,0.0000
+2001: A Space Odyssey,Comedy Nights with Kapil,15,8.1913,1.8312,0.0000
+2001: A Space Odyssey,Harry Potter 2,10,9.8196,1.0184,0.2500
+2001: A Space Odyssey,Inception,19,12.2289,1.5537,0.6667
+2001: A Space Odyssey,Interstellar,9,6.1477,1.4640,0.6667
+2001: A Space Odyssey,It's a Wonderful Life,10,6.5298,1.5314,0.0000
+2001: A Space Odyssey,Once Upon a Time in the West,4,5.2837,0.7571,0.0000
+2001: A Space Odyssey,Parasite,8,5.8320,1.3717,0.0000
+2001: A Space Odyssey,Prison Break,16,7.4603,2.1447,0.0000
+2001: A Space Odyssey,Pulp Fiction,19,22.2313,0.8547,0.0000
+2001: A Space Odyssey,Schindler's List,6,6.2640,0.9579,0.0000
+2001: A Space Odyssey,Star Wars: Episode V - The Empire Strikes Back,8,9.4707,0.8447,0.2500
+2001: A Space Odyssey,The Dark Knight,33,29.6583,1.1127,0.0000
+2001: A Space Odyssey,The Departed,9,6.3637,1.4143,0.0000
+2001: A Space Odyssey,The Godfather: Part II,8,7.7593,1.0310,0.0000
+2001: A Space Odyssey,"The Good, the Bad and the Ugly",3,9.9692,0.3009,0.0000
+2001: A Space Odyssey,The Intouchables,28,17.0639,1.6409,0.0000
+2001: A Space Odyssey,The Lion King,7,8.5237,0.8212,0.2500
+2001: A Space Odyssey,The Lord of the Rings,15,8.9058,1.6843,0.2000
+2001: A Space Odyssey,The Lord of the Rings: The Fellowship of the Ring,34,21.6830,1.5681,0.2000
+2001: A Space Odyssey,The Lord of the Rings: The Return of the King,8,21.2676,0.3762,0.2000
+2001: A Space Odyssey,The Pianist,17,11.8301,1.4370,0.0000
+2001: A Space Odyssey,The Shawshank Redemption,11,10.8498,1.0138,0.0000
+2001: A Space Odyssey,The Silence of the Lambs,28,22.3476,1.2529,0.0000
+2001: A Space Odyssey,Whiplash,20,16.4325,1.2171,0.0000
+3 Idiots,Inception,4,5.1282,0.7800,0.0000
+3 Idiots,Pulp Fiction,12,9.3228,1.2872,0.3333
+3 Idiots,The Dark Knight,16,12.4374,1.2864,0.2500
+3 Idiots,The Intouchables,8,7.1558,1.1180,0.6667
+3 Idiots,The Lord of the Rings: The Fellowship of the Ring,10,9.0929,1.0998,0.2000
+3 Idiots,The Lord of the Rings: The Return of the King,10,8.9187,1.1212,0.2000
+3 Idiots,The Silence of the Lambs,9,9.3716,0.9604,0.2500
+3 Idiots,Whiplash,8,6.8911,1.1609,0.3333
+Alien,Billa,12,5.5567,2.1595,0.0000
+Alien,Inception,10,5.7200,1.7483,0.2500
+Alien,Pulp Fiction,6,10.3985,0.5770,0.0000
+Alien,The Dark Knight,24,13.8724,1.7300,0.0000
+Alien,The Intouchables,17,7.9815,2.1299,0.0000
+Alien,The Lord of the Rings: The Fellowship of the Ring,28,10.1420,2.7608,0.0000
+Alien,The Lord of the Rings: The Return of the King,11,9.9477,1.1058,0.0000
+Alien,The Pianist,10,5.5334,1.8072,0.0000
+Alien,The Shawshank Redemption,7,5.0749,1.3793,0.0000
+Alien,The Silence of the Lambs,13,10.4529,1.2437,0.0000
+Alien,Whiplash,9,7.6862,1.1709,0.0000
+Aliens,Inception,4,5.1282,0.7800,0.6667
+Aliens,Pulp Fiction,11,9.3228,1.1799,0.0000
+Aliens,The Dark Knight,19,12.4374,1.5277,0.2500
+Aliens,The Intouchables,13,7.1558,1.8167,0.0000
+Aliens,The Lord of the Rings: The Fellowship of the Ring,13,9.0929,1.4297,0.2000
+Aliens,The Lord of the Rings: The Return of the King,16,8.9187,1.7940,0.2000
+Aliens,The Silence of the Lambs,9,9.3716,0.9604,0.0000
+Aliens,Whiplash,10,6.8911,1.4512,0.0000
+Amadeus,Pulp Fiction,7,8.2471,0.8488,0.2500
+Amadeus,The Dark Knight,16,11.0023,1.4542,0.2000
+Amadeus,The Intouchables,6,6.3302,0.9478,0.5000
+Amadeus,The Lord of the Rings: The Fellowship of the Ring,18,8.0437,2.2378,0.1667
+Amadeus,The Lord of the Rings: The Return of the King,9,7.8896,1.1407,0.1667
+Amadeus,The Silence of the Lambs,17,8.2902,2.0506,0.2000
+Amadeus,Whiplash,8,6.0959,1.3123,0.6667
+American Beauty,Pulp Fiction,8,6.4542,1.2395,0.5000
+American Beauty,The Dark Knight,11,8.6105,1.2775,0.3333
+American Beauty,The Lord of the Rings: The Fellowship of the Ring,11,6.2951,1.7474,0.2500
+American Beauty,The Lord of the Rings: The Return of the King,4,6.1745,0.6478,0.2500
+American Beauty,The Silence of the Lambs,11,6.4880,1.6954,0.3333
+American History X,Billa,6,5.5567,1.0798,0.2500
+American History X,Inception,5,5.7200,0.8741,0.0000
+American History X,Pulp Fiction,3,10.3985,0.2885,1.0000
+American History X,The Dark Knight,9,13.8724,0.6488,0.6667
+American History X,The Intouchables,6,7.9815,0.7517,0.2500
+American History X,The Lord of the Rings: The Fellowship of the Ring,9,10.1420,0.8874,0.2000
+American History X,The Lord of the Rings: The Return of the King,20,9.9477,2.0105,0.2000
+American History X,The Pianist,3,5.5334,0.5422,0.2500
+American History X,The Shawshank Redemption,7,5.0749,1.3793,0.5000
+American History X,The Silence of the Lambs,11,10.4529,1.0523,0.6667
+American History X,Whiplash,17,7.6862,2.2118,0.3333
+Apocalypse Now,Avengers: Infinity War,13,6.2583,2.0772,0.0000
+Apocalypse Now,Back to the Future,41,18.8075,2.1800,0.0000
+Apocalypse Now,Billa,30,23.1850,1.2939,0.0000
+Apocalypse Now,Black Panther,13,11.5439,1.1261,0.0000
+Apocalypse Now,Braveheart,22,10.4738,2.1005,0.6667
+Apocalypse Now,Capernaum,20,8.2039,2.4379,0.5000
+Apocalypse Now,Casablanca,27,19.6505,1.3740,0.6667
+Apocalypse Now,City of God,11,6.4529,1.7047,0.3333
+Apocalypse Now,Comedy Nights with Kapil,23,15.9863,1.4387,0.0000
+Apocalypse Now,Fight Club,4,5.0910,0.7857,0.5000
+Apocalypse Now,Gladiator,9,6.4529,1.3947,0.2500
+Apocalypse Now,Hara-Kiri,11,5.8692,1.8742,0.2500
+Apocalypse Now,Harry Potter 2,20,19.1641,1.0436,0.0000
+Apocalypse Now,Inception,29,23.8660,1.2151,0.0000
+Apocalypse Now,Interstellar,14,11.9979,1.1669,0.2500
+Apocalypse Now,It's a Wonderful Life,14,12.7437,1.0986,0.2500
+Apocalypse Now,Kanan Gill Comedy,13,7.1663,1.8140,0.0000
+Apocalypse Now,Léon: The Professional,12,7.5878,1.5815,0.2500
+Apocalypse Now,Modern Times,9,7.3284,1.2281,0.3333
+Apocalypse Now,Once Upon a Time in America,8,6.2583,1.2783,0.3333
+Apocalypse Now,Once Upon a Time in the West,15,10.3117,1.4547,0.0000
+Apocalypse Now,One Flew Over the Cuckoo's Nest,3,6.5178,0.4603,0.5000
+Apocalypse Now,Parasite,16,11.3817,1.4058,0.3333
+Apocalypse Now,Princess Mononoke,9,5.0910,1.7678,0.0000
+Apocalypse Now,Prison Break,23,14.5596,1.5797,0.2500
+Apocalypse Now,Psycho,12,6.6150,1.8140,0.0000
+Apocalypse Now,Pulp Fiction,27,43.3868,0.6223,0.3333
+Apocalypse Now,Schindler's List,16,12.2248,1.3088,0.2500
+Apocalypse Now,Se7en,7,8.1067,0.8635,0.2500
+Apocalypse Now,Seven Samurai,7,5.4152,1.2926,0.3333
+Apocalypse Now,Star Wars: Episode IV - A New Hope,9,6.6150,1.3605,0.0000
+Apocalypse Now,Star Wars: Episode V - The Empire Strikes Back,19,18.4832,1.0280,0.0000
+Apocalypse Now,The Dark Knight,69,57.8815,1.1921,0.2500
+Apocalypse Now,The Departed,17,12.4194,1.3688,0.2500
+Apocalypse Now,The Godfather: Part II,16,15.1432,1.0566,0.3333
+Apocalypse Now,"The Good, the Bad and the Ugly",17,19.4560,0.8738,0.0000
+Apocalypse Now,The Intouchables,37,33.3022,1.1110,0.2500
+Apocalypse Now,The Lion King,20,16.6349,1.2023,0.2500
+Apocalypse Now,The Lives of Others,6,5.4801,1.0949,0.3333
+Apocalypse Now,The Lord of the Rings,18,17.3807,1.0356,0.2000
+Apocalypse Now,The Lord of the Rings: The Fellowship of the Ring,65,42.3168,1.5360,0.2000
+Apocalypse Now,The Lord of the Rings: The Return of the King,55,41.5061,1.3251,0.2000
+Apocalypse Now,The Lord of the Rings: The Two Towers,12,6.8420,1.7539,0.2000
+Apocalypse Now,The Pianist,32,23.0878,1.3860,0.6667
+Apocalypse Now,The Prestige,10,5.5774,1.7930,0.2500
+Apocalypse Now,The Shawshank Redemption,29,21.1746,1.3696,0.5000
+Apocalypse Now,The Silence of the Lambs,46,43.6138,1.0547,0.2500
+Apocalypse Now,The Usual Suspects,5,5.4801,0.9124,0.2500
+Apocalypse Now,Toy Story,19,7.7500,2.4516,0.0000
+Apocalypse Now,Whiplash,50,32.0699,1.5591,0.3333
+Apocalypse Now,Witness for the Prosecution,8,7.3933,1.0821,0.2500
+Avengers: Endgame,Pulp Fiction,7,5.9164,1.1832,0.0000
+Avengers: Endgame,The Dark Knight,12,7.8929,1.5203,0.2000
+Avengers: Endgame,The Lord of the Rings: The Fellowship of the Ring,10,5.7705,1.7330,0.4000
+Avengers: Endgame,The Lord of the Rings: The Return of the King,5,5.6599,0.8834,0.4000
+Avengers: Endgame,The Silence of the Lambs,4,5.9473,0.6726,0.0000
+Avengers: Infinity War,Back to the Future,29,14.9993,1.9334,0.5000
+Avengers: Infinity War,Billa,33,18.4906,1.7847,0.2000
+Avengers: Infinity War,Black Panther,13,9.2065,1.4120,1.0000
+Avengers: Infinity War,Braveheart,15,8.3531,1.7957,0.0000
+Avengers: Infinity War,Capernaum,14,6.5428,2.1398,0.0000
+Avengers: Infinity War,Casablanca,11,15.6717,0.7019,0.0000
+Avengers: Infinity War,City of God,7,5.1463,1.3602,0.0000
+Avengers: Infinity War,Comedy Nights with Kapil,14,12.7494,1.0981,0.0000
+Avengers: Infinity War,Gladiator,5,5.1463,0.9716,0.5000
+Avengers: Infinity War,Harry Potter 2,21,15.2838,1.3740,0.2000
+Avengers: Infinity War,Inception,17,19.0336,0.8932,1.0000
+Avengers: Infinity War,Interstellar,9,9.5685,0.9406,0.5000
+Avengers: Infinity War,It's a Wonderful Life,12,10.1633,1.1807,0.0000
+Avengers: Infinity War,Kanan Gill Comedy,6,5.7153,1.0498,0.0000
+Avengers: Infinity War,Léon: The Professional,13,6.0515,2.1482,0.2000
+Avengers: Infinity War,Modern Times,4,5.8446,0.6844,0.0000
+Avengers: Infinity War,Once Upon a Time in the West,21,8.2238,2.5536,0.0000
+Avengers: Infinity War,One Flew Over the Cuckoo's Nest,8,5.1980,1.5390,0.0000
+Avengers: Infinity War,Parasite,6,9.0772,0.6610,0.0000
+Avengers: Infinity War,Prison Break,8,11.6116,0.6890,0.2000
+Avengers: Infinity War,Psycho,7,5.2756,1.3269,0.0000
+Avengers: Infinity War,Pulp Fiction,36,34.6019,1.0404,0.0000
+Avengers: Infinity War,Schindler's List,9,9.7496,0.9231,0.0000
+Avengers: Infinity War,Se7en,8,6.4652,1.2374,0.0000
+Avengers: Infinity War,Star Wars: Episode IV - A New Hope,4,5.2756,0.7582,0.5000
+Avengers: Infinity War,Star Wars: Episode V - The Empire Strikes Back,29,14.7407,1.9673,0.5000
+Avengers: Infinity War,The Dark Knight,59,46.1617,1.2781,0.2000
+Avengers: Infinity War,The Departed,6,9.9047,0.6058,0.0000
+Avengers: Infinity War,The Godfather: Part II,16,12.0770,1.3248,0.0000
+Avengers: Infinity War,"The Good, the Bad and the Ugly",8,15.5165,0.5156,0.0000
+Avengers: Infinity War,The Intouchables,40,26.5592,1.5061,0.0000
+Avengers: Infinity War,The Lion King,24,13.2666,1.8090,0.2000
+Avengers: Infinity War,The Lord of the Rings,20,13.8614,1.4429,0.4000
+Avengers: Infinity War,The Lord of the Rings: The Fellowship of the Ring,42,33.7485,1.2445,0.4000
+Avengers: Infinity War,The Lord of the Rings: The Return of the King,42,33.1020,1.2688,0.4000
+Avengers: Infinity War,The Lord of the Rings: The Two Towers,6,5.4567,1.0996,0.4000
+Avengers: Infinity War,The Pianist,27,18.4130,1.4664,0.0000
+Avengers: Infinity War,The Shawshank Redemption,21,16.8872,1.2435,0.0000
+Avengers: Infinity War,The Silence of the Lambs,39,34.7829,1.1212,0.0000
+Avengers: Infinity War,Toy Story,16,6.1808,2.5887,0.2000
+Avengers: Infinity War,Whiplash,38,25.5764,1.4857,0.0000
+Avengers: Infinity War,Witness for the Prosecution,12,5.8963,2.0352,0.0000
+Back to the Future,Bicycle Thieves,1,5.5179,0.1812,0.0000
+Back to the Future,Billa,92,55.5675,1.6556,0.0000
+Back to the Future,Black Panther,51,27.6672,1.8433,0.5000
+Back to the Future,Braveheart,36,25.1025,1.4341,0.0000
+Back to the Future,Capernaum,24,19.6623,1.2206,0.0000
+Back to the Future,Captain America,19,7.9271,2.3968,0.5000
+Back to the Future,Casablanca,57,47.0963,1.2103,0.0000
+Back to the Future,Cinema Paradiso,28,11.8907,2.3548,0.0000
+Back to the Future,City Lights,3,5.5956,0.5361,0.2000
+Back to the Future,City of God,18,15.4656,1.1639,0.0000
+Back to the Future,Comedy Nights with Kapil,58,38.3144,1.5138,0.3333
+Back to the Future,Dangal,7,6.6059,1.0597,0.0000
+Back to the Future,Django Unchained,8,6.3728,1.2553,0.0000
+Back to the Future,Fantastic Beasts: The Crimes of Grindelwald,12,11.1135,1.0798,0.2000
+Back to the Future,Fight Club,24,12.2015,1.9670,0.0000
+Back to the Future,Game of Thrones,17,9.0929,1.8696,0.1667
+Back to the Future,Gladiator,28,15.4656,1.8105,0.2000
+Back to the Future,Good Will Hunting,8,5.0516,1.5837,0.0000
+Back to the Future,Hara-Kiri,12,14.0667,0.8531,0.0000
+Back to the Future,Harry Potter 1,8,9.0929,0.8798,0.2000
+Back to the Future,Harry Potter 2,52,45.9306,1.1321,0.2000
+Back to the Future,High and Low,13,5.4402,2.3896,0.0000
+Back to the Future,Inception,73,57.1995,1.2762,0.5000
+Back to the Future,Inglourious Basterds,10,6.2951,1.5885,0.2000
+Back to the Future,Interstellar,40,28.7552,1.3911,0.5000
+Back to the Future,It's a Wonderful Life,35,30.5427,1.1459,0.0000
+Back to the Future,Joker,9,6.1396,1.4659,0.0000
+Back to the Future,Kanan Gill Comedy,22,17.1754,1.2809,0.3333
+Back to the Future,Léon: The Professional,36,18.1857,1.9796,0.0000
+Back to the Future,Modern Times,28,17.5640,1.5942,0.2500
+Back to the Future,Oldboy,10,5.0516,1.9796,0.0000
+Back to the Future,Once Upon a Time in America,21,14.9993,1.4001,0.0000
+Back to the Future,Once Upon a Time in the West,51,24.7139,2.0636,0.0000
+Back to the Future,One Flew Over the Cuckoo's Nest,20,15.6211,1.2803,0.0000
+Back to the Future,Parasite,39,27.2786,1.4297,0.0000
+Back to the Future,Princess Mononoke,12,12.2015,0.9835,0.2000
+Back to the Future,Prison Break,58,34.8948,1.6621,0.0000
+Back to the Future,Psycho,26,15.8542,1.6399,0.0000
+Back to the Future,Pulp Fiction,103,103.9850,0.9905,0.0000
+Back to the Future,Rear Window,2,5.2847,0.3784,0.0000
+Back to the Future,Saaho,19,11.5798,1.6408,0.0000
+Back to the Future,Schindler's List,26,29.2992,0.8874,0.0000
+Back to the Future,Se7en,44,19.4292,2.2646,0.0000
+Back to the Future,Seven Samurai,24,12.9787,1.8492,0.0000
+Back to the Future,Spider-Man: Into the Spider-Verse,8,7.6940,1.0398,0.2000
+Back to the Future,Star Wars: Episode IV - A New Hope,17,15.8542,1.0723,0.2000
+Back to the Future,Star Wars: Episode V - The Empire Strikes Back,79,44.2985,1.7834,0.2000
+Back to the Future,Star Wars: Episode VI - Return of the Jedi,14,8.3157,1.6836,0.2000
+Back to the Future,Taare Zameen Par,9,5.3625,1.6783,0.0000
+Back to the Future,Terminator 2: Judgment Day,8,6.6836,1.1970,0.2500
+Back to the Future,The Dark Knight,189,138.7244,1.3624,0.0000
+Back to the Future,The Dark Knight Rises,21,7.8494,2.6754,0.0000
+Back to the Future,The Departed,44,29.7655,1.4782,0.0000
+Back to the Future,The Godfather: Part II,50,36.2937,1.3776,0.0000
+Back to the Future,"The Good, the Bad and the Ugly",28,46.6300,0.6005,0.0000
+Back to the Future,The Great Dictator,10,5.2070,1.9205,0.2000
+Back to the Future,The Green Mile,20,10.1809,1.9645,0.0000
+Back to the Future,The Hunt,6,6.9945,0.8578,0.0000
+Back to the Future,The Intouchables,133,79.8151,1.6664,0.2000
+Back to the Future,The Lion King,59,39.8687,1.4799,0.2000
+Back to the Future,The Lives of Others,18,13.1341,1.3705,0.0000
+Back to the Future,The Lord of the Rings,72,41.6562,1.7284,0.1667
+Back to the Future,The Lord of the Rings: The Fellowship of the Ring,149,101.4203,1.4691,0.1667
+Back to the Future,The Lord of the Rings: The Return of the King,127,99.4774,1.2767,0.1667
+Back to the Future,The Lord of the Rings: The Two Towers,18,16.3982,1.0977,0.1667
+Back to the Future,The Pianist,84,55.3343,1.5180,0.0000
+Back to the Future,The Prestige,31,13.3673,2.3191,0.2000
+Back to the Future,The Shawshank Redemption,73,50.7490,1.4385,0.0000
+Back to the Future,The Shining,9,5.2847,1.7030,0.0000
+Back to the Future,The Silence of the Lambs,144,104.5290,1.3776,0.0000
+Back to the Future,The Usual Suspects,25,13.1341,1.9034,0.0000
+Back to the Future,The Wolf of Wall Street,11,8.2380,1.3353,0.2000
+Back to the Future,Toy Story,43,18.5743,2.3150,0.5000
+Back to the Future,Whiplash,110,76.8619,1.4311,0.0000
+Back to the Future,Witness for the Prosecution,34,17.7194,1.9188,0.0000
+Back to the Future,Your Name,10,5.2847,1.8922,0.0000
+Bicycle Thieves,Billa,8,6.8022,1.1761,0.0000
+Bicycle Thieves,Casablanca,7,5.7652,1.2142,0.3333
+Bicycle Thieves,Harry Potter 2,8,5.6225,1.4228,0.0000
+Bicycle Thieves,Inception,10,7.0020,1.4282,0.0000
+Bicycle Thieves,Pulp Fiction,13,12.7292,1.0213,0.5000
+Bicycle Thieves,Star Wars: Episode V - The Empire Strikes Back,11,5.4228,2.0285,0.0000
+Bicycle Thieves,The Dark Knight,26,16.9818,1.5311,0.3333
+Bicycle Thieves,"The Good, the Bad and the Ugly",5,5.7082,0.8759,0.0000
+Bicycle Thieves,The Intouchables,11,9.7705,1.1258,0.3333
+Bicycle Thieves,The Lord of the Rings,3,5.0993,0.5883,0.2500
+Bicycle Thieves,The Lord of the Rings: The Fellowship of the Ring,23,12.4152,1.8526,0.2500
+Bicycle Thieves,The Lord of the Rings: The Return of the King,11,12.1774,0.9033,0.2500
+Bicycle Thieves,The Pianist,7,6.7737,1.0334,0.3333
+Bicycle Thieves,The Shawshank Redemption,8,6.2124,1.2878,1.0000
+Bicycle Thieves,The Silence of the Lambs,23,12.7958,1.7975,0.3333
+Bicycle Thieves,Whiplash,12,9.4090,1.2754,0.5000
+Billa,Black Panther,57,34.1069,1.6712,0.2000
+Billa,Braveheart,51,30.9453,1.6481,0.0000
+Billa,Capernaum,33,24.2389,1.3614,0.0000
+Billa,Captain America,20,9.7722,2.0466,0.2000
+Billa,Casablanca,77,58.0584,1.3263,0.0000
+Billa,Cinema Paradiso,23,14.6583,1.5691,0.0000
+Billa,City Lights,2,6.8980,0.2899,0.0000
+Billa,City of God,21,19.0654,1.1015,0.2500
+Billa,Comedy Nights with Kapil,85,47.2323,1.7996,0.0000
+Billa,Dangal,6,8.1435,0.7368,0.0000
+Billa,Django Unchained,12,7.8561,1.5275,0.0000
+Billa,Fantastic Beasts: The Crimes of Grindelwald,17,13.7003,1.2409,0.0000
+Billa,Fight Club,23,15.0415,1.5291,0.0000
+Billa,Game of Thrones,17,11.2093,1.5166,0.1667
+Billa,Gladiator,21,19.0654,1.1015,0.2000
+Billa,Good Will Hunting,8,6.2274,1.2846,0.0000
+Billa,Grave of the Fireflies,7,6.1316,1.1416,0.0000
+Billa,Hara-Kiri,27,17.3409,1.5570,0.2000
+Billa,Harry Potter 1,6,11.2093,0.5353,0.0000
+Billa,Harry Potter 2,57,56.6213,1.0067,0.0000
+Billa,High and Low,9,6.7064,1.3420,0.5000
+Billa,Inception,127,70.5132,1.8011,0.2000
+Billa,Inglourious Basterds,15,7.7603,1.9329,0.0000
+Billa,Interstellar,45,35.4482,1.2695,0.0000
+Billa,It's a Wonderful Life,51,37.6517,1.3545,0.0000
+Billa,Joker,11,7.5687,1.4534,0.5000
+Billa,Kanan Gill Comedy,37,21.1731,1.7475,0.0000
+Billa,Life Is Beautiful,9,6.0358,1.4911,0.0000
+Billa,Léon: The Professional,28,22.4186,1.2490,0.5000
+Billa,Modern Times,29,21.6522,1.3394,0.0000
+Billa,Oldboy,12,6.2274,1.9270,0.2000
+Billa,Once Upon a Time in America,32,18.4906,1.7306,0.2500
+Billa,Once Upon a Time in the West,47,30.4663,1.5427,0.0000
+Billa,One Flew Over the Cuckoo's Nest,31,19.2570,1.6098,0.0000
+Billa,Parasite,36,33.6279,1.0705,0.2500
+Billa,Princess Mononoke,18,15.0415,1.1967,0.0000
+Billa,Prison Break,67,43.0169,1.5575,0.5000
+Billa,Psycho,33,19.5444,1.6885,0.2000
+Billa,Pulp Fiction,163,128.1884,1.2716,0.2500
+Billa,Rear Window,6,6.5148,0.9210,0.2500
+Billa,Saaho,41,14.2751,2.8721,0.6667
+Billa,Schindler's List,60,36.1189,1.6612,0.0000
+Billa,Se7en,35,23.9515,1.4613,0.2000
+Billa,Seven Samurai,31,15.9996,1.9375,0.2500
+Billa,Spider-Man: Into the Spider-Verse,13,9.4848,1.3706,0.2000
+Billa,Star Wars: Episode IV - A New Hope,17,19.5444,0.8698,0.2000
+Billa,Star Wars: Episode V - The Empire Strikes Back,83,54.6094,1.5199,0.2000
+Billa,Star Wars: Episode VI - Return of the Jedi,11,10.2512,1.0730,0.2000
+Billa,Taare Zameen Par,7,6.6106,1.0589,0.0000
+Billa,Terminator 2: Judgment Day,7,8.2393,0.8496,0.2500
+Billa,The Dark Knight,268,171.0137,1.5671,0.5000
+Billa,The Dark Knight Rises,18,9.6764,1.8602,0.2500
+Billa,The Departed,51,36.6937,1.3899,0.5000
+Billa,The Godfather: Part II,66,44.7414,1.4751,0.2500
+Billa,"The Good, the Bad and the Ugly",19,57.4836,0.3305,0.0000
+Billa,The Great Dictator,9,6.4190,1.4021,0.0000
+Billa,The Green Mile,17,12.5506,1.3545,0.2000
+Billa,The Hunt,14,8.6225,1.6237,0.0000
+Billa,The Intouchables,187,98.3927,1.9005,0.0000
+Billa,The Lion King,121,49.1485,2.4619,0.0000
+Billa,The Lives of Others,20,16.1912,1.2352,0.2500
+Billa,The Lord of the Rings,125,51.3520,2.4342,0.1667
+Billa,The Lord of the Rings: The Fellowship of the Ring,209,125.0268,1.6716,0.1667
+Billa,The Lord of the Rings: The Return of the King,143,122.6316,1.1661,0.1667
+Billa,The Lord of the Rings: The Two Towers,18,20.2151,0.8904,0.1667
+Billa,The Pianist,101,68.2139,1.4806,0.0000
+Billa,The Prestige,18,16.4786,1.0923,0.0000
+Billa,The Shawshank Redemption,79,62.5613,1.2628,0.0000
+Billa,The Shining,16,6.5148,2.4559,0.0000
+Billa,The Silence of the Lambs,192,128.8590,1.4900,0.5000
+Billa,The Usual Suspects,24,16.1912,1.4823,0.2000
+Billa,The Wolf of Wall Street,16,10.1554,1.5755,0.2000
+Billa,Toy Story,31,22.8976,1.3539,0.0000
+Billa,Vertigo,8,5.8442,1.3689,0.2000
+Billa,Whiplash,108,94.7521,1.1398,0.0000
+Billa,Witness for the Prosecution,37,21.8438,1.6938,0.2000
+Billa,Your Name,8,6.5148,1.2280,0.0000
+Black Panther,Braveheart,20,15.4077,1.2980,0.0000
+Black Panther,Capernaum,20,12.0686,1.6572,0.0000
+Black Panther,Casablanca,33,28.9074,1.1416,0.0000
+Black Panther,Cinema Paradiso,11,7.2984,1.5072,0.0000
+Black Panther,City of God,16,9.4927,1.6855,0.0000
+Black Panther,Comedy Nights with Kapil,35,23.5171,1.4883,0.0000
+Black Panther,Fantastic Beasts: The Crimes of Grindelwald,10,6.8214,1.4660,0.2000
+Black Panther,Fight Club,8,7.4892,1.0682,0.0000
+Black Panther,Game of Thrones,11,5.5811,1.9709,0.4000
+Black Panther,Gladiator,15,9.4927,1.5802,0.5000
+Black Panther,Hara-Kiri,13,8.6341,1.5057,0.2000
+Black Panther,Harry Potter 1,7,5.5811,1.2542,0.2000
+Black Panther,Harry Potter 2,29,28.1919,1.0287,0.2000
+Black Panther,Inception,51,35.1087,1.4526,1.0000
+Black Panther,Interstellar,24,17.6497,1.3598,0.5000
+Black Panther,It's a Wonderful Life,31,18.7469,1.6536,0.0000
+Black Panther,Kanan Gill Comedy,14,10.5421,1.3280,0.0000
+Black Panther,Léon: The Professional,21,11.1623,1.8813,0.2000
+Black Panther,Modern Times,9,10.7807,0.8348,0.0000
+Black Panther,Once Upon a Time in America,14,9.2065,1.5207,0.0000
+Black Panther,Once Upon a Time in the West,26,15.1692,1.7140,0.0000
+Black Panther,One Flew Over the Cuckoo's Nest,10,9.5881,1.0430,0.0000
+Black Panther,Parasite,14,16.7434,0.8362,0.0000
+Black Panther,Princess Mononoke,13,7.4892,1.7358,0.2000
+Black Panther,Prison Break,31,21.4182,1.4474,0.2000
+Black Panther,Psycho,16,9.7312,1.6442,0.0000
+Black Panther,Pulp Fiction,43,63.8253,0.6737,0.0000
+Black Panther,Saaho,9,7.1076,1.2663,0.2500
+Black Panther,Schindler's List,24,17.9837,1.3345,0.0000
+Black Panther,Se7en,24,11.9255,2.0125,0.0000
+Black Panther,Seven Samurai,30,7.9662,3.7659,0.2500
+Black Panther,Star Wars: Episode IV - A New Hope,7,9.7312,0.7193,0.5000
+Black Panther,Star Wars: Episode V - The Empire Strikes Back,39,27.1901,1.4343,0.5000
+Black Panther,Star Wars: Episode VI - Return of the Jedi,7,5.1041,1.3714,0.5000
+Black Panther,The Dark Knight,113,85.1481,1.3271,0.2000
+Black Panther,The Departed,25,18.2699,1.3684,0.0000
+Black Panther,The Godfather: Part II,43,22.2768,1.9303,0.0000
+Black Panther,"The Good, the Bad and the Ugly",15,28.6212,0.5241,0.0000
+Black Panther,The Green Mile,4,6.2490,0.6401,0.0000
+Black Panther,The Intouchables,62,48.9900,1.2656,0.0000
+Black Panther,The Lion King,40,24.4711,1.6346,0.2000
+Black Panther,The Lives of Others,20,8.0616,2.4809,0.0000
+Black Panther,The Lord of the Rings,33,25.5683,1.2907,0.4000
+Black Panther,The Lord of the Rings: The Fellowship of the Ring,89,62.2511,1.4297,0.4000
+Black Panther,The Lord of the Rings: The Return of the King,67,61.0586,1.0973,0.4000
+Black Panther,The Lord of the Rings: The Two Towers,14,10.0651,1.3909,0.4000
+Black Panther,The Pianist,50,33.9638,1.4722,0.0000
+Black Panther,The Prestige,12,8.2047,1.4626,0.2000
+Black Panther,The Shawshank Redemption,47,31.1494,1.5089,0.0000
+Black Panther,The Silence of the Lambs,72,64.1592,1.1222,0.0000
+Black Panther,The Usual Suspects,17,8.0616,2.1088,0.0000
+Black Panther,The Wolf of Wall Street,3,5.0564,0.5933,0.0000
+Black Panther,Toy Story,21,11.4008,1.8420,0.2000
+Black Panther,Whiplash,70,47.1773,1.4838,0.0000
+Black Panther,Witness for the Prosecution,21,10.8761,1.9308,0.0000
+Braveheart,Capernaum,16,10.9499,1.4612,0.3333
+Braveheart,Casablanca,33,26.2278,1.2582,0.5000
+Braveheart,Cinema Paradiso,14,6.6219,2.1142,0.2500
+Braveheart,City of God,10,8.6128,1.1611,0.2500
+Braveheart,Comedy Nights with Kapil,38,21.3371,1.7809,0.0000
+Braveheart,Fantastic Beasts: The Crimes of Grindelwald,7,6.1891,1.1310,0.0000
+Braveheart,Fight Club,8,6.7950,1.1773,0.3333
+Braveheart,Game of Thrones,7,5.0638,1.3824,0.1667
+Braveheart,Gladiator,14,8.6128,1.6255,0.2000
+Braveheart,Hara-Kiri,9,7.8337,1.1489,0.2000
+Braveheart,Harry Potter 1,6,5.0638,1.1849,0.0000
+Braveheart,Harry Potter 2,27,25.5786,1.0556,0.0000
+Braveheart,Inception,46,31.8542,1.4441,0.0000
+Braveheart,Interstellar,23,16.0137,1.4363,0.2000
+Braveheart,It's a Wonderful Life,23,17.0091,1.3522,0.2000
+Braveheart,Kanan Gill Comedy,10,9.5649,1.0455,0.0000
+Braveheart,Léon: The Professional,19,10.1276,1.8761,0.2000
+Braveheart,Modern Times,16,9.7813,1.6358,0.2500
+Braveheart,Once Upon a Time in America,21,8.3531,2.5140,0.2500
+Braveheart,Once Upon a Time in the West,21,13.7631,1.5258,0.0000
+Braveheart,One Flew Over the Cuckoo's Nest,7,8.6993,0.8047,0.3333
+Braveheart,Parasite,20,15.1913,1.3165,0.2500
+Braveheart,Princess Mononoke,13,6.7950,1.9132,0.0000
+Braveheart,Prison Break,39,19.4328,2.0069,0.2000
+Braveheart,Psycho,8,8.8292,0.9061,0.0000
+Braveheart,Pulp Fiction,65,57.9089,1.1225,0.2500
+Braveheart,Saaho,14,6.4487,2.1710,0.0000
+Braveheart,Schindler's List,20,16.3166,1.2257,0.5000
+Braveheart,Se7en,16,10.8200,1.4787,0.2000
+Braveheart,Seven Samurai,15,7.2278,2.0753,0.2500
+Braveheart,Star Wars: Episode IV - A New Hope,10,8.8292,1.1326,0.0000
+Braveheart,Star Wars: Episode V - The Empire Strikes Back,35,24.6697,1.4187,0.0000
+Braveheart,The Dark Knight,100,77.2551,1.2944,0.2000
+Braveheart,The Departed,22,16.5763,1.3272,0.2000
+Braveheart,The Godfather: Part II,24,20.2118,1.1874,0.2500
+Braveheart,"The Good, the Bad and the Ugly",20,25.9681,0.7702,0.0000
+Braveheart,The Green Mile,10,5.6697,1.7638,0.2000
+Braveheart,The Intouchables,71,44.4487,1.5973,0.5000
+Braveheart,The Lion King,35,22.2027,1.5764,0.2000
+Braveheart,The Lives of Others,12,7.3144,1.6406,0.2500
+Braveheart,The Lord of the Rings,39,23.1982,1.6812,0.1667
+Braveheart,The Lord of the Rings: The Fellowship of the Ring,68,56.4806,1.2040,0.1667
+Braveheart,The Lord of the Rings: The Return of the King,62,55.3986,1.1192,0.1667
+Braveheart,The Lord of the Rings: The Two Towers,8,9.1321,0.8760,0.1667
+Braveheart,The Pianist,40,30.8155,1.2980,1.0000
+Braveheart,The Prestige,8,7.4442,1.0747,0.2000
+Braveheart,The Shawshank Redemption,30,28.2620,1.0615,0.3333
+Braveheart,The Silence of the Lambs,78,58.2118,1.3399,0.2000
+Braveheart,The Usual Suspects,21,7.3144,2.8711,0.2000
+Braveheart,Toy Story,20,10.3440,1.9335,0.0000
+Braveheart,Whiplash,48,42.8041,1.1214,0.2500
+Braveheart,Witness for the Prosecution,32,9.8679,3.2428,0.2000
+Capernaum,Casablanca,41,20.5437,1.9957,0.3333
+Capernaum,Cinema Paradiso,5,5.1868,0.9640,0.5000
+Capernaum,City of God,20,6.7462,2.9646,0.5000
+Capernaum,Comedy Nights with Kapil,28,16.7130,1.6753,0.0000
+Capernaum,Fight Club,7,5.3224,1.3152,1.0000
+Capernaum,Gladiator,5,6.7462,0.7412,0.3333
+Capernaum,Hara-Kiri,4,6.1360,0.6519,0.3333
+Capernaum,Harry Potter 2,12,20.0352,0.5989,0.0000
+Capernaum,Inception,37,24.9508,1.4829,0.0000
+Capernaum,Interstellar,14,12.5432,1.1161,0.3333
+Capernaum,It's a Wonderful Life,13,13.3229,0.9758,0.3333
+Capernaum,Kanan Gill Comedy,14,7.4920,1.8687,0.0000
+Capernaum,Léon: The Professional,9,7.9327,1.1345,0.3333
+Capernaum,Modern Times,11,7.6615,1.4357,0.5000
+Capernaum,Once Upon a Time in America,12,6.5428,1.8341,0.5000
+Capernaum,Once Upon a Time in the West,6,10.7804,0.5566,0.0000
+Capernaum,One Flew Over the Cuckoo's Nest,15,6.8140,2.2013,1.0000
+Capernaum,Parasite,9,11.8991,0.7564,0.5000
+Capernaum,Princess Mononoke,4,5.3224,0.7515,0.0000
+Capernaum,Prison Break,20,15.2214,1.3139,0.3333
+Capernaum,Psycho,10,6.9157,1.4460,0.0000
+Capernaum,Pulp Fiction,55,45.3590,1.2125,0.5000
+Capernaum,Saaho,13,5.0512,2.5737,0.0000
+Capernaum,Schindler's List,19,12.7805,1.4866,0.3333
+Capernaum,Se7en,14,8.4751,1.6519,0.3333
+Capernaum,Seven Samurai,11,5.6614,1.9430,0.5000
+Capernaum,Star Wars: Episode IV - A New Hope,14,6.9157,2.0244,0.0000
+Capernaum,Star Wars: Episode V - The Empire Strikes Back,21,19.3233,1.0868,0.0000
+Capernaum,The Dark Knight,72,60.5125,1.1898,0.3333
+Capernaum,The Departed,22,12.9839,1.6944,0.3333
+Capernaum,The Godfather: Part II,17,15.8316,1.0738,0.5000
+Capernaum,"The Good, the Bad and the Ugly",19,20.3403,0.9341,0.0000
+Capernaum,The Intouchables,45,34.8159,1.2925,0.3333
+Capernaum,The Lion King,22,17.3910,1.2650,0.3333
+Capernaum,The Lives of Others,4,5.7292,0.6982,0.5000
+Capernaum,The Lord of the Rings,24,18.1707,1.3208,0.2500
+Capernaum,The Lord of the Rings: The Fellowship of the Ring,55,44.2403,1.2432,0.2500
+Capernaum,The Lord of the Rings: The Return of the King,59,43.3927,1.3597,0.2500
+Capernaum,The Lord of the Rings: The Two Towers,10,7.1530,1.3980,0.2500
+Capernaum,The Pianist,41,24.1372,1.6986,0.3333
+Capernaum,The Prestige,11,5.8309,1.8865,0.3333
+Capernaum,The Shawshank Redemption,25,22.1371,1.1293,1.0000
+Capernaum,The Silence of the Lambs,44,45.5963,0.9650,0.3333
+Capernaum,The Usual Suspects,11,5.7292,1.9200,0.3333
+Capernaum,Toy Story,26,8.1022,3.2090,0.0000
+Capernaum,Whiplash,50,33.5277,1.4913,0.5000
+Capernaum,Witness for the Prosecution,13,7.7293,1.6819,0.3333
+Captain America,Casablanca,18,8.2825,2.1733,0.0000
+Captain America,Comedy Nights with Kapil,8,6.7380,1.1873,0.0000
+Captain America,Harry Potter 2,7,8.0774,0.8666,0.2000
+Captain America,Inception,14,10.0592,1.3918,1.0000
+Captain America,Interstellar,2,5.0569,0.3955,0.5000
+Captain America,It's a Wonderful Life,7,5.3713,1.3032,0.0000
+Captain America,Prison Break,14,6.1367,2.2814,0.2000
+Captain America,Pulp Fiction,30,18.2870,1.6405,0.0000
+Captain America,Schindler's List,6,5.1526,1.1645,0.0000
+Captain America,Star Wars: Episode V - The Empire Strikes Back,11,7.7904,1.4120,0.5000
+Captain America,The Dark Knight,34,24.3964,1.3937,0.2000
+Captain America,The Departed,11,5.2346,2.1014,0.0000
+Captain America,The Godfather: Part II,11,6.3827,1.7234,0.0000
+Captain America,"The Good, the Bad and the Ugly",3,8.2005,0.3658,0.0000
+Captain America,The Intouchables,15,14.0364,1.0686,0.0000
+Captain America,The Lion King,11,7.0114,1.5689,0.2000
+Captain America,The Lord of the Rings,7,7.3257,0.9555,0.4000
+Captain America,The Lord of the Rings: The Fellowship of the Ring,28,17.8360,1.5699,0.4000
+Captain America,The Lord of the Rings: The Return of the King,28,17.4943,1.6005,0.4000
+Captain America,The Pianist,17,9.7312,1.7470,0.0000
+Captain America,The Shawshank Redemption,16,8.9248,1.7928,0.0000
+Captain America,The Silence of the Lambs,24,18.3827,1.3056,0.0000
+Captain America,Whiplash,15,13.5171,1.1097,0.0000
+Casablanca,Cinema Paradiso,23,12.4237,1.8513,0.6667
+Casablanca,City Lights,2,5.8464,0.3421,0.5000
+Casablanca,City of God,27,16.1589,1.6709,0.2500
+Casablanca,Comedy Nights with Kapil,49,40.0319,1.2240,0.0000
+Casablanca,Dangal,7,6.9021,1.0142,0.2000
+Casablanca,Django Unchained,6,6.6584,0.9011,0.2500
+Casablanca,Fantastic Beasts: The Crimes of Grindelwald,14,11.6117,1.2057,0.0000
+Casablanca,Fight Club,14,12.7485,1.0982,0.3333
+Casablanca,Game of Thrones,12,9.5005,1.2631,0.1667
+Casablanca,Gladiator,17,16.1589,1.0521,0.2000
+Casablanca,Good Will Hunting,7,5.2780,1.3263,0.6667
+Casablanca,Grave of the Fireflies,5,5.1968,0.9621,0.5000
+Casablanca,Hara-Kiri,12,14.6973,0.8165,0.2000
+Casablanca,Harry Potter 1,3,9.5005,0.3158,0.0000
+Casablanca,Harry Potter 2,31,47.9895,0.6460,0.0000
+Casablanca,High and Low,7,5.6840,1.2315,0.2000
+Casablanca,Inception,61,59.7636,1.0207,0.0000
+Casablanca,Inglourious Basterds,8,6.5772,1.2163,0.5000
+Casablanca,Interstellar,34,30.0442,1.1317,0.2000
+Casablanca,It's a Wonderful Life,36,31.9118,1.1281,0.2000
+Casablanca,Joker,11,6.4148,1.7148,0.2000
+Casablanca,Kanan Gill Comedy,27,17.9453,1.5046,0.0000
+Casablanca,Life Is Beautiful,5,5.1156,0.9774,0.5000
+Casablanca,Léon: The Professional,24,19.0009,1.2631,0.2000
+Casablanca,Modern Times,22,18.3513,1.1988,0.2500
+Casablanca,Oldboy,2,5.2780,0.3789,0.2000
+Casablanca,Once Upon a Time in America,23,15.6717,1.4676,0.2500
+Casablanca,Once Upon a Time in the West,28,25.8218,1.0844,0.0000
+Casablanca,One Flew Over the Cuckoo's Nest,23,16.3213,1.4092,0.3333
+Casablanca,Parasite,16,28.5014,0.5614,0.2500
+Casablanca,Princess Mononoke,13,12.7485,1.0197,0.0000
+Casablanca,Prison Break,48,36.4591,1.3165,0.2000
+Casablanca,Psycho,13,16.5649,0.7848,0.0000
+Casablanca,Pulp Fiction,142,108.6464,1.3070,0.2500
+Casablanca,Rear Window,7,5.5216,1.2677,0.0000
+Casablanca,Saaho,23,12.0989,1.9010,0.0000
+Casablanca,Schindler's List,45,30.6126,1.4700,0.2000
+Casablanca,Se7en,32,20.3001,1.5763,0.2000
+Casablanca,Seven Samurai,28,13.5605,2.0648,0.2500
+Casablanca,Spider-Man: Into the Spider-Verse,13,8.0389,1.6171,0.0000
+Casablanca,Star Wars: Episode IV - A New Hope,20,16.5649,1.2074,0.0000
+Casablanca,Star Wars: Episode V - The Empire Strikes Back,70,46.2843,1.5124,0.0000
+Casablanca,Star Wars: Episode VI - Return of the Jedi,14,8.6885,1.6113,0.0000
+Casablanca,Taare Zameen Par,6,5.6028,1.0709,0.2500
+Casablanca,Terminator 2: Judgment Day,12,6.9833,1.7184,0.0000
+Casablanca,The Dark Knight,206,144.9431,1.4212,0.2000
+Casablanca,The Dark Knight Rises,15,8.2013,1.8290,0.2500
+Casablanca,The Departed,37,31.0998,1.1897,0.2000
+Casablanca,The Godfather: Part II,52,37.9207,1.3713,0.2500
+Casablanca,"The Good, the Bad and the Ugly",30,48.7204,0.6158,0.0000
+Casablanca,The Great Dictator,3,5.4404,0.5514,0.5000
+Casablanca,The Green Mile,11,10.6373,1.0341,0.2000
+Casablanca,The Hunt,7,7.3081,0.9578,0.3333
+Casablanca,The Intouchables,108,83.3930,1.2951,0.2000
+Casablanca,The Lion King,63,41.6559,1.5124,0.2000
+Casablanca,The Lives of Others,15,13.7229,1.0931,0.2500
+Casablanca,The Lord of the Rings,57,43.5235,1.3096,0.1667
+Casablanca,The Lord of the Rings: The Fellowship of the Ring,136,105.9668,1.2834,0.1667
+Casablanca,The Lord of the Rings: The Return of the King,133,103.9368,1.2796,0.1667
+Casablanca,The Lord of the Rings: The Two Towers,24,17.1333,1.4008,0.1667
+Casablanca,The Pianist,89,57.8148,1.5394,0.5000
+Casablanca,The Prestige,13,13.9665,0.9308,0.2000
+Casablanca,The Shawshank Redemption,86,53.0240,1.6219,0.3333
+Casablanca,The Shining,10,5.5216,1.8111,0.2500
+Casablanca,The Silence of the Lambs,113,109.2148,1.0347,0.2000
+Casablanca,The Usual Suspects,13,13.7229,0.9473,0.2000
+Casablanca,The Wolf of Wall Street,4,8.6073,0.4647,0.0000
+Casablanca,Toy Story,33,19.4069,1.7004,0.0000
+Casablanca,Whiplash,106,80.3074,1.3199,0.2500
+Casablanca,Witness for the Prosecution,29,18.5137,1.5664,0.2000
+Casablanca,Your Name,7,5.5216,1.2677,0.2000
+Cinema Paradiso,Comedy Nights with Kapil,21,10.1071,2.0778,0.0000
+Cinema Paradiso,Harry Potter 2,10,12.1162,0.8253,0.0000
+Cinema Paradiso,Inception,29,15.0888,1.9220,0.0000
+Cinema Paradiso,Interstellar,10,7.5854,1.3183,0.2500
+Cinema Paradiso,It's a Wonderful Life,13,8.0569,1.6135,0.2500
+Cinema Paradiso,Once Upon a Time in the West,10,6.5194,1.5339,0.0000
+Cinema Paradiso,Parasite,5,7.1959,0.6948,0.3333
+Cinema Paradiso,Prison Break,18,9.2050,1.9555,0.2500
+Cinema Paradiso,Pulp Fiction,49,27.4305,1.7863,0.3333
+Cinema Paradiso,Schindler's List,17,7.7289,2.1995,0.2500
+Cinema Paradiso,Se7en,13,5.1253,2.5364,0.2500
+Cinema Paradiso,Star Wars: Episode V - The Empire Strikes Back,18,11.6856,1.5404,0.0000
+Cinema Paradiso,The Dark Knight,57,36.5945,1.5576,0.2500
+Cinema Paradiso,The Departed,13,7.8519,1.6556,0.2500
+Cinema Paradiso,The Godfather: Part II,9,9.5740,0.9400,0.3333
+Cinema Paradiso,"The Good, the Bad and the Ugly",9,12.3007,0.7317,0.0000
+Cinema Paradiso,The Intouchables,41,21.0547,1.9473,0.2500
+Cinema Paradiso,The Lion King,18,10.5171,1.7115,0.2500
+Cinema Paradiso,The Lord of the Rings,17,10.9886,1.5471,0.2000
+Cinema Paradiso,The Lord of the Rings: The Fellowship of the Ring,45,26.7540,1.6820,0.2000
+Cinema Paradiso,The Lord of the Rings: The Return of the King,33,26.2415,1.2576,0.2000
+Cinema Paradiso,The Pianist,23,14.5968,1.5757,0.2500
+Cinema Paradiso,The Shawshank Redemption,39,13.3872,2.9132,0.5000
+Cinema Paradiso,The Silence of the Lambs,47,27.5740,1.7045,0.2500
+Cinema Paradiso,Whiplash,38,20.2756,1.8742,0.3333
+City Lights,Harry Potter 2,1,5.7017,0.1754,0.0000
+City Lights,Inception,5,7.1006,0.7042,0.0000
+City Lights,Pulp Fiction,8,12.9085,0.6197,0.2500
+City Lights,Star Wars: Episode V - The Empire Strikes Back,6,5.4991,1.0911,0.0000
+City Lights,The Dark Knight,17,17.2210,0.9872,0.2000
+City Lights,"The Good, the Bad and the Ugly",0,5.7886,0.0000,0.0000
+City Lights,The Intouchables,6,9.9081,0.6056,0.5000
+City Lights,The Lord of the Rings,3,5.1711,0.5801,0.1667
+City Lights,The Lord of the Rings: The Fellowship of the Ring,5,12.5901,0.3971,0.1667
+City Lights,The Lord of the Rings: The Return of the King,9,12.3489,0.7288,0.1667
+City Lights,The Pianist,5,6.8691,0.7279,0.2000
+City Lights,The Shawshank Redemption,3,6.2999,0.4762,0.3333
+City Lights,The Silence of the Lambs,10,12.9760,0.7707,0.2000
+City Lights,Whiplash,5,9.5415,0.5240,0.2500
+City of God,Comedy Nights with Kapil,9,13.1458,0.6846,0.0000
+City of God,Gladiator,3,5.3063,0.5654,0.2500
+City of God,Harry Potter 2,7,15.7589,0.4442,0.0000
+City of God,Inception,10,19.6254,0.5095,0.0000
+City of God,Interstellar,2,9.8660,0.2027,0.2500
+City of God,It's a Wonderful Life,11,10.4793,1.0497,0.2500
+City of God,Kanan Gill Comedy,12,5.8929,2.0363,0.0000
+City of God,Léon: The Professional,8,6.2396,1.2821,0.6667
+City of God,Modern Times,7,6.0263,1.1616,0.3333
+City of God,Once Upon a Time in America,8,5.1463,1.5545,1.0000
+City of God,Once Upon a Time in the West,5,8.4794,0.5897,0.0000
+City of God,One Flew Over the Cuckoo's Nest,9,5.3596,1.6792,0.5000
+City of God,Parasite,7,9.3594,0.7479,0.3333
+City of God,Prison Break,14,11.9725,1.1693,0.6667
+City of God,Psycho,10,5.4396,1.8384,0.0000
+City of God,Pulp Fiction,37,35.6776,1.0371,1.0000
+City of God,Schindler's List,10,10.0527,0.9948,0.2500
+City of God,Se7en,10,6.6662,1.5001,0.6667
+City of God,Star Wars: Episode IV - A New Hope,6,5.4396,1.1030,0.0000
+City of God,Star Wars: Episode V - The Empire Strikes Back,8,15.1990,0.5264,0.0000
+City of God,The Dark Knight,41,47.5968,0.8614,0.6667
+City of God,The Departed,9,10.2126,0.8813,0.6667
+City of God,The Godfather: Part II,12,12.4525,0.9637,1.0000
+City of God,"The Good, the Bad and the Ugly",13,15.9989,0.8126,0.0000
+City of God,The Intouchables,27,27.3848,0.9859,0.2500
+City of God,The Lion King,10,13.6791,0.7310,0.2500
+City of God,The Lord of the Rings,21,14.2924,1.4693,0.2000
+City of God,The Lord of the Rings: The Fellowship of the Ring,31,34.7977,0.8909,0.2000
+City of God,The Lord of the Rings: The Return of the King,46,34.1310,1.3477,0.2000
+City of God,The Lord of the Rings: The Two Towers,6,5.6263,1.0664,0.2000
+City of God,The Pianist,28,18.9854,1.4748,0.2500
+City of God,The Shawshank Redemption,13,17.4122,0.7466,0.5000
+City of God,The Silence of the Lambs,29,35.8643,0.8086,0.6667
+City of God,Toy Story,14,6.3729,2.1968,0.0000
+City of God,Whiplash,30,26.3716,1.1376,0.3333
+City of God,Witness for the Prosecution,5,6.0796,0.8224,0.6667
+Coco,Pulp Fiction,8,8.2471,0.9700,0.0000
+Coco,The Dark Knight,11,11.0023,0.9998,0.0000
+Coco,The Intouchables,7,6.3302,1.1058,0.0000
+Coco,The Lord of the Rings: The Fellowship of the Ring,8,8.0437,0.9946,0.1667
+Coco,The Lord of the Rings: The Return of the King,3,7.8896,0.3802,0.1667
+Coco,The Silence of the Lambs,7,8.2902,0.8444,0.0000
+Coco,Whiplash,5,6.0959,0.8202,0.0000
+Comedy Nights with Kapil,Dangal,1,5.6150,0.1781,0.0000
+Comedy Nights with Kapil,Django Unchained,5,5.4169,0.9230,0.0000
+Comedy Nights with Kapil,Fantastic Beasts: The Crimes of Grindelwald,7,9.4465,0.7410,0.0000
+Comedy Nights with Kapil,Fight Club,18,10.3713,1.7356,0.0000
+Comedy Nights with Kapil,Game of Thrones,24,7.7289,3.1052,0.0000
+Comedy Nights with Kapil,Gladiator,24,13.1458,1.8257,0.0000
+Comedy Nights with Kapil,Hara-Kiri,15,11.9567,1.2545,0.0000
+Comedy Nights with Kapil,Harry Potter 1,9,7.7289,1.1645,0.0000
+Comedy Nights with Kapil,Harry Potter 2,18,39.0410,0.4611,0.0000
+Comedy Nights with Kapil,Inception,106,48.6196,2.1802,0.0000
+Comedy Nights with Kapil,Inglourious Basterds,2,5.3508,0.3738,0.0000
+Comedy Nights with Kapil,Interstellar,38,24.4419,1.5547,0.0000
+Comedy Nights with Kapil,It's a Wonderful Life,47,25.9613,1.8104,0.0000
+Comedy Nights with Kapil,Joker,2,5.2187,0.3832,0.0000
+Comedy Nights with Kapil,Kanan Gill Comedy,60,14.5991,4.1098,1.0000
+Comedy Nights with Kapil,Léon: The Professional,29,15.4579,1.8761,0.0000
+Comedy Nights with Kapil,Modern Times,17,14.9294,1.1387,0.5000
+Comedy Nights with Kapil,Once Upon a Time in America,22,12.7494,1.7256,0.0000
+Comedy Nights with Kapil,Once Upon a Time in the West,42,21.0068,1.9993,0.0000
+Comedy Nights with Kapil,One Flew Over the Cuckoo's Nest,18,13.2779,1.3556,0.0000
+Comedy Nights with Kapil,Parasite,12,23.1868,0.5175,0.0000
+Comedy Nights with Kapil,Princess Mononoke,12,10.3713,1.1570,0.0000
+Comedy Nights with Kapil,Prison Break,54,29.6606,1.8206,0.0000
+Comedy Nights with Kapil,Psycho,19,13.4761,1.4099,0.0000
+Comedy Nights with Kapil,Pulp Fiction,90,88.3872,1.0182,0.0000
+Comedy Nights with Kapil,Saaho,16,9.8428,1.6255,0.0000
+Comedy Nights with Kapil,Schindler's List,67,24.9043,2.6903,0.0000
+Comedy Nights with Kapil,Se7en,25,16.5148,1.5138,0.0000
+Comedy Nights with Kapil,Seven Samurai,28,11.0319,2.5381,0.0000
+Comedy Nights with Kapil,Spider-Man: Into the Spider-Verse,7,6.5399,1.0704,0.0000
+Comedy Nights with Kapil,Star Wars: Episode IV - A New Hope,15,13.4761,1.1131,0.0000
+Comedy Nights with Kapil,Star Wars: Episode V - The Empire Strikes Back,38,37.6538,1.0092,0.0000
+Comedy Nights with Kapil,Star Wars: Episode VI - Return of the Jedi,13,7.0683,1.8392,0.0000
+Comedy Nights with Kapil,Terminator 2: Judgment Day,7,5.6811,1.2322,0.0000
+Comedy Nights with Kapil,The Dark Knight,206,117.9157,1.7470,0.0000
+Comedy Nights with Kapil,The Dark Knight Rises,11,6.6720,1.6487,0.0000
+Comedy Nights with Kapil,The Departed,38,25.3007,1.5019,0.0000
+Comedy Nights with Kapil,The Godfather: Part II,40,30.8497,1.2966,0.0000
+Comedy Nights with Kapil,"The Good, the Bad and the Ugly",12,39.6355,0.3028,0.0000
+Comedy Nights with Kapil,The Green Mile,13,8.6538,1.5022,0.0000
+Comedy Nights with Kapil,The Hunt,8,5.9453,1.3456,0.0000
+Comedy Nights with Kapil,The Intouchables,131,67.8428,1.9309,0.3333
+Comedy Nights with Kapil,The Lion King,54,33.8884,1.5935,0.0000
+Comedy Nights with Kapil,The Lives of Others,19,11.1640,1.7019,0.0000
+Comedy Nights with Kapil,The Lord of the Rings,60,35.4077,1.6945,0.0000
+Comedy Nights with Kapil,The Lord of the Rings: The Fellowship of the Ring,172,86.2073,1.9952,0.0000
+Comedy Nights with Kapil,The Lord of the Rings: The Return of the King,69,84.5558,0.8160,0.0000
+Comedy Nights with Kapil,The Lord of the Rings: The Two Towers,18,13.9385,1.2914,0.0000
+Comedy Nights with Kapil,The Pianist,81,47.0342,1.7222,0.0000
+Comedy Nights with Kapil,The Prestige,21,11.3622,1.8482,0.0000
+Comedy Nights with Kapil,The Shawshank Redemption,48,43.1367,1.1127,0.0000
+Comedy Nights with Kapil,The Silence of the Lambs,146,88.8497,1.6432,0.0000
+Comedy Nights with Kapil,The Usual Suspects,26,11.1640,2.3289,0.0000
+Comedy Nights with Kapil,The Wolf of Wall Street,21,7.0023,2.9990,0.3333
+Comedy Nights with Kapil,Toy Story,25,15.7882,1.5835,0.3333
+Comedy Nights with Kapil,Whiplash,74,65.3326,1.1327,0.0000
+Comedy Nights with Kapil,Witness for the Prosecution,20,15.0615,1.3279,0.0000
+Dangal,Harry Potter 2,6,6.7312,0.8914,0.0000
+Dangal,Inception,7,8.3827,0.8351,0.0000
+Dangal,Prison Break,7,5.1139,1.3688,0.2000
+Dangal,Pulp Fiction,16,15.2392,1.0499,0.2500
+Dangal,Star Wars: Episode V - The Empire Strikes Back,7,6.4920,1.0782,0.0000
+Dangal,The Dark Knight,31,20.3303,1.5248,0.2000
+Dangal,The Godfather: Part II,5,5.3189,0.9400,0.2500
+Dangal,"The Good, the Bad and the Ugly",3,6.8337,0.4390,0.0000
+Dangal,The Intouchables,9,11.6970,0.7694,0.5000
+Dangal,The Lion King,8,5.8428,1.3692,0.2000
+Dangal,The Lord of the Rings,6,6.1048,0.9828,0.1667
+Dangal,The Lord of the Rings: The Fellowship of the Ring,20,14.8633,1.3456,0.1667
+Dangal,The Lord of the Rings: The Return of the King,31,14.5786,2.1264,0.1667
+Dangal,The Pianist,15,8.1093,1.8497,0.5000
+Dangal,The Shawshank Redemption,10,7.4374,1.3446,0.3333
+Dangal,The Silence of the Lambs,20,15.3189,1.3056,0.2000
+Dangal,Whiplash,17,11.2642,1.5092,0.2500
+Das Boot,Pulp Fiction,6,5.5578,1.0796,0.3333
+Das Boot,The Dark Knight,11,7.4146,1.4836,0.2500
+Das Boot,The Lord of the Rings: The Fellowship of the Ring,11,5.4207,2.0292,0.2000
+Das Boot,The Lord of the Rings: The Return of the King,7,5.3169,1.3166,0.2000
+Das Boot,The Silence of the Lambs,11,5.5869,1.9689,0.2500
+Django Unchained,Harry Potter 2,6,6.4936,0.9240,0.0000
+Django Unchained,Inception,9,8.0868,1.1129,0.0000
+Django Unchained,Pulp Fiction,9,14.7013,0.6122,0.3333
+Django Unchained,Star Wars: Episode V - The Empire Strikes Back,9,6.2629,1.4370,0.0000
+Django Unchained,The Dark Knight,28,19.6128,1.4276,0.2500
+Django Unchained,The Godfather: Part II,6,5.1312,1.1693,0.3333
+Django Unchained,"The Good, the Bad and the Ugly",5,6.5925,0.7584,0.5000
+Django Unchained,The Intouchables,19,11.2842,1.6838,0.2500
+Django Unchained,The Lion King,3,5.6366,0.5322,0.2500
+Django Unchained,The Lord of the Rings,10,5.8893,1.6980,0.2000
+Django Unchained,The Lord of the Rings: The Fellowship of the Ring,18,14.3387,1.2553,0.2000
+Django Unchained,The Lord of the Rings: The Return of the King,15,14.0640,1.0665,0.2000
+Django Unchained,The Pianist,10,7.8231,1.2783,0.2500
+Django Unchained,The Shawshank Redemption,8,7.1749,1.1150,0.5000
+Django Unchained,The Silence of the Lambs,19,14.7782,1.2857,0.2500
+Django Unchained,Whiplash,22,10.8667,2.0245,0.3333
+Eternal Sunshine of the Spotless Mind,Pulp Fiction,4,5.9164,0.6761,0.2500
+Eternal Sunshine of the Spotless Mind,The Dark Knight,10,7.8929,1.2670,0.2000
+Eternal Sunshine of the Spotless Mind,The Lord of the Rings: The Fellowship of the Ring,11,5.7705,1.9063,0.1667
+Eternal Sunshine of the Spotless Mind,The Lord of the Rings: The Return of the King,9,5.6599,1.5901,0.1667
+Eternal Sunshine of the Spotless Mind,The Silence of the Lambs,4,5.9473,0.6726,0.2000
+Fantastic Beasts: The Crimes of Grindelwald,Harry Potter 2,43,11.3243,3.7972,1.0000
+Fantastic Beasts: The Crimes of Grindelwald,Inception,16,14.1026,1.1345,0.2000
+Fantastic Beasts: The Crimes of Grindelwald,Interstellar,7,7.0896,0.9874,0.2000
+Fantastic Beasts: The Crimes of Grindelwald,It's a Wonderful Life,5,7.5303,0.6640,0.5000
+Fantastic Beasts: The Crimes of Grindelwald,Once Upon a Time in the West,6,6.0933,0.9847,0.0000
+Fantastic Beasts: The Crimes of Grindelwald,Parasite,9,6.7256,1.3382,0.0000
+Fantastic Beasts: The Crimes of Grindelwald,Prison Break,6,8.6034,0.6974,0.0000
+Fantastic Beasts: The Crimes of Grindelwald,Pulp Fiction,26,25.6377,1.0141,0.0000
+Fantastic Beasts: The Crimes of Grindelwald,Schindler's List,3,7.2238,0.4153,0.0000
+Fantastic Beasts: The Crimes of Grindelwald,Star Wars: Episode V - The Empire Strikes Back,7,10.9219,0.6409,0.5000
+Fantastic Beasts: The Crimes of Grindelwald,The Dark Knight,22,34.2027,0.6432,0.0000
+Fantastic Beasts: The Crimes of Grindelwald,The Departed,9,7.3387,1.2264,0.0000
+Fantastic Beasts: The Crimes of Grindelwald,The Godfather: Part II,6,8.9483,0.6705,0.0000
+Fantastic Beasts: The Crimes of Grindelwald,"The Good, the Bad and the Ugly",19,11.4967,1.6526,0.0000
+Fantastic Beasts: The Crimes of Grindelwald,The Intouchables,20,19.6785,1.0163,0.0000
+Fantastic Beasts: The Crimes of Grindelwald,The Lion King,9,9.8297,0.9156,0.2000
+Fantastic Beasts: The Crimes of Grindelwald,The Lord of the Rings,14,10.2704,1.3631,0.4000
+Fantastic Beasts: The Crimes of Grindelwald,The Lord of the Rings: The Fellowship of the Ring,32,25.0054,1.2797,0.4000
+Fantastic Beasts: The Crimes of Grindelwald,The Lord of the Rings: The Return of the King,35,24.5263,1.4270,0.4000
+Fantastic Beasts: The Crimes of Grindelwald,The Pianist,17,13.6428,1.2461,0.0000
+Fantastic Beasts: The Crimes of Grindelwald,The Shawshank Redemption,16,12.5123,1.2787,0.0000
+Fantastic Beasts: The Crimes of Grindelwald,The Silence of the Lambs,35,25.7718,1.3581,0.0000
+Fantastic Beasts: The Crimes of Grindelwald,Whiplash,27,18.9504,1.4248,0.0000
+Fight Club,Harry Potter 2,5,12.4329,0.4022,0.0000
+Fight Club,Inception,24,15.4833,1.5501,0.0000
+Fight Club,Interstellar,9,7.7837,1.1563,0.3333
+Fight Club,It's a Wonderful Life,8,8.2676,0.9676,0.3333
+Fight Club,Once Upon a Time in the West,7,6.6898,1.0464,0.0000
+Fight Club,Parasite,2,7.3840,0.2709,0.5000
+Fight Club,Prison Break,24,9.4457,2.5408,0.3333
+Fight Club,Pulp Fiction,33,28.1477,1.1724,0.5000
+Fight Club,Schindler's List,15,7.9310,1.8913,0.3333
+Fight Club,Se7en,10,5.2593,1.9014,0.3333
+Fight Club,Star Wars: Episode V - The Empire Strikes Back,17,11.9912,1.4177,0.0000
+Fight Club,The Dark Knight,58,37.5513,1.5446,0.3333
+Fight Club,The Departed,7,8.0572,0.8688,0.3333
+Fight Club,The Godfather: Part II,20,9.8243,2.0358,0.5000
+Fight Club,"The Good, the Bad and the Ugly",0,12.6223,0.0000,0.0000
+Fight Club,The Intouchables,42,21.6051,1.9440,0.3333
+Fight Club,The Lion King,29,10.7920,2.6872,0.3333
+Fight Club,The Lord of the Rings,20,11.2759,1.7737,0.2500
+Fight Club,The Lord of the Rings: The Fellowship of the Ring,48,27.4534,1.7484,0.2500
+Fight Club,The Lord of the Rings: The Return of the King,23,26.9275,0.8541,0.2500
+Fight Club,The Pianist,15,14.9784,1.0014,0.3333
+Fight Club,The Shawshank Redemption,15,13.7372,1.0919,1.0000
+Fight Club,The Silence of the Lambs,10,28.2949,0.3534,0.3333
+Fight Club,Toy Story,5,5.0279,0.9945,0.0000
+Fight Club,Whiplash,26,20.8057,1.2497,0.5000
+Full Metal Jacket,Pulp Fiction,6,5.9164,1.0141,0.3333
+Full Metal Jacket,The Dark Knight,13,7.8929,1.6470,0.2500
+Full Metal Jacket,The Lord of the Rings: The Fellowship of the Ring,8,5.7705,1.3864,0.2000
+Full Metal Jacket,The Lord of the Rings: The Return of the King,6,5.6599,1.0601,0.2000
+Full Metal Jacket,The Silence of the Lambs,10,5.9473,1.6814,0.2500
+Game of Thrones,Harry Potter 2,6,9.2653,0.6476,0.4000
+Game of Thrones,Inception,25,11.5385,2.1667,0.4000
+Game of Thrones,Interstellar,17,5.8006,2.9307,0.4000
+Game of Thrones,It's a Wonderful Life,11,6.1612,1.7854,0.4000
+Game of Thrones,Parasite,7,5.5027,1.2721,0.2000
+Game of Thrones,Prison Break,34,7.0391,4.8301,0.4000
+Game of Thrones,Pulp Fiction,25,20.9763,1.1918,0.2000
+Game of Thrones,Schindler's List,19,5.9104,3.2147,0.1667
+Game of Thrones,Star Wars: Episode V - The Empire Strikes Back,14,8.9361,1.5667,0.7500
+Game of Thrones,The Dark Knight,55,27.9841,1.9654,0.4000
+Game of Thrones,The Departed,21,6.0044,3.4974,0.1667
+Game of Thrones,The Godfather: Part II,13,7.3213,1.7756,0.2000
+Game of Thrones,"The Good, the Bad and the Ugly",7,9.4064,0.7442,0.0000
+Game of Thrones,The Intouchables,31,16.1006,1.9254,0.1667
+Game of Thrones,The Lion King,11,8.0425,1.3677,0.4000
+Game of Thrones,The Lord of the Rings,19,8.4031,2.2611,1.0000
+Game of Thrones,The Lord of the Rings: The Fellowship of the Ring,40,20.4589,1.9551,1.0000
+Game of Thrones,The Lord of the Rings: The Return of the King,16,20.0670,0.7973,1.0000
+Game of Thrones,The Pianist,26,11.1623,2.3293,0.1667
+Game of Thrones,The Shawshank Redemption,11,10.2373,1.0745,0.2500
+Game of Thrones,The Silence of the Lambs,40,21.0860,1.8970,0.1667
+Game of Thrones,Whiplash,15,15.5049,0.9674,0.2000
+Gladiator,Harry Potter 2,23,15.7589,1.4595,0.2000
+Gladiator,Inception,49,19.6254,2.4968,0.5000
+Gladiator,Interstellar,13,9.8660,1.3177,0.5000
+Gladiator,It's a Wonderful Life,19,10.4793,1.8131,0.2000
+Gladiator,Kanan Gill Comedy,10,5.8929,1.6969,0.0000
+Gladiator,Léon: The Professional,13,6.2396,2.0835,0.5000
+Gladiator,Modern Times,9,6.0263,1.4935,0.2500
+Gladiator,Once Upon a Time in America,6,5.1463,1.1659,0.2500
+Gladiator,Once Upon a Time in the West,16,8.4794,1.8869,0.0000
+Gladiator,One Flew Over the Cuckoo's Nest,2,5.3596,0.3732,0.3333
+Gladiator,Parasite,6,9.3594,0.6411,0.2500
+Gladiator,Prison Break,19,11.9725,1.5870,0.5000
+Gladiator,Psycho,4,5.4396,0.7353,0.0000
+Gladiator,Pulp Fiction,35,35.6776,0.9810,0.2500
+Gladiator,Schindler's List,14,10.0527,1.3927,0.2000
+Gladiator,Se7en,7,6.6662,1.0501,0.2000
+Gladiator,Star Wars: Episode IV - A New Hope,5,5.4396,0.9192,0.5000
+Gladiator,Star Wars: Episode V - The Empire Strikes Back,20,15.1990,1.3159,0.5000
+Gladiator,The Dark Knight,62,47.5968,1.3026,0.5000
+Gladiator,The Departed,10,10.2126,0.9792,0.2000
+Gladiator,The Godfather: Part II,29,12.4525,2.3288,0.2500
+Gladiator,"The Good, the Bad and the Ugly",12,15.9989,0.7501,0.0000
+Gladiator,The Intouchables,41,27.3848,1.4972,0.2000
+Gladiator,The Lion King,16,13.6791,1.1697,0.5000
+Gladiator,The Lord of the Rings,26,14.2924,1.8192,0.7500
+Gladiator,The Lord of the Rings: The Fellowship of the Ring,74,34.7977,2.1266,0.7500
+Gladiator,The Lord of the Rings: The Return of the King,29,34.1310,0.8497,0.7500
+Gladiator,The Lord of the Rings: The Two Towers,9,5.6263,1.5996,0.7500
+Gladiator,The Pianist,36,18.9854,1.8962,0.2000
+Gladiator,The Shawshank Redemption,19,17.4122,1.0912,0.3333
+Gladiator,The Silence of the Lambs,51,35.8643,1.4220,0.2000
+Gladiator,Toy Story,0,6.3729,0.0000,0.2000
+Gladiator,Whiplash,39,26.3716,1.4789,0.2500
+Gladiator,Witness for the Prosecution,9,6.0796,1.4804,0.2000
+Good Will Hunting,Harry Potter 2,3,5.1474,0.5828,0.0000
+Good Will Hunting,Inception,16,6.4103,2.4960,0.0000
+Good Will Hunting,Pulp Fiction,22,11.6535,1.8878,0.3333
+Good Will Hunting,The Dark Knight,23,15.5467,1.4794,0.2500
+Good Will Hunting,"The Good, the Bad and the Ugly",3,5.2258,0.5741,0.0000
+Good Will Hunting,The Intouchables,16,8.9448,1.7887,0.2500
+Good Will Hunting,The Lord of the Rings: The Fellowship of the Ring,24,11.3661,2.1115,0.2000
+Good Will Hunting,The Lord of the Rings: The Return of the King,17,11.1483,1.5249,0.2000
+Good Will Hunting,The Pianist,16,6.2013,2.5801,0.2500
+Good Will Hunting,The Shawshank Redemption,15,5.6874,2.6374,0.5000
+Good Will Hunting,The Silence of the Lambs,19,11.7145,1.6219,0.2500
+Good Will Hunting,Whiplash,16,8.6138,1.8575,0.3333
+Goodfellas,Pulp Fiction,5,8.0678,0.6197,0.6667
+Goodfellas,The Dark Knight,6,10.7631,0.5575,0.5000
+Goodfellas,The Intouchables,6,6.1925,0.9689,0.5000
+Goodfellas,The Lord of the Rings: The Fellowship of the Ring,10,7.8688,1.2708,0.1667
+Goodfellas,The Lord of the Rings: The Return of the King,12,7.7181,1.5548,0.1667
+Goodfellas,The Silence of the Lambs,6,8.1100,0.7398,0.5000
+Goodfellas,Whiplash,13,5.9634,2.1800,0.2500
+Grave of the Fireflies,Harry Potter 2,9,5.0682,1.7758,0.0000
+Grave of the Fireflies,Inception,14,6.3117,2.2181,0.0000
+Grave of the Fireflies,Pulp Fiction,12,11.4742,1.0458,0.2500
+Grave of the Fireflies,The Dark Knight,20,15.3075,1.3065,0.2000
+Grave of the Fireflies,"The Good, the Bad and the Ugly",2,5.1454,0.3887,0.0000
+Grave of the Fireflies,The Intouchables,15,8.8072,1.7032,0.2000
+Grave of the Fireflies,The Lord of the Rings: The Fellowship of the Ring,20,11.1912,1.7871,0.1667
+Grave of the Fireflies,The Lord of the Rings: The Return of the King,11,10.9768,1.0021,0.1667
+Grave of the Fireflies,The Pianist,10,6.1059,1.6378,0.5000
+Grave of the Fireflies,The Shawshank Redemption,8,5.5999,1.4286,0.3333
+Grave of the Fireflies,The Silence of the Lambs,13,11.5342,1.1271,0.2000
+Grave of the Fireflies,Whiplash,11,8.4813,1.2970,0.2500
+Hamilton,Pulp Fiction,9,6.6335,1.3567,0.2000
+Hamilton,The Dark Knight,9,8.8497,1.0170,0.1667
+Hamilton,The Intouchables,7,5.0917,1.3748,0.4000
+Hamilton,The Lord of the Rings: The Fellowship of the Ring,4,6.4699,0.6182,0.1429
+Hamilton,The Lord of the Rings: The Return of the King,7,6.3460,1.1031,0.1429
+Hamilton,The Silence of the Lambs,6,6.6682,0.8998,0.1667
+Hara-Kiri,Harry Potter 2,12,14.3335,0.8372,0.0000
+Hara-Kiri,Inception,16,17.8502,0.8963,0.2000
+Hara-Kiri,Interstellar,10,8.9736,1.1144,0.2000
+Hara-Kiri,It's a Wonderful Life,7,9.5314,0.7344,0.2000
+Hara-Kiri,Kanan Gill Comedy,4,5.3599,0.7463,0.0000
+Hara-Kiri,Léon: The Professional,11,5.6752,1.9383,0.5000
+Hara-Kiri,Modern Times,4,5.4812,0.7298,0.2500
+Hara-Kiri,Once Upon a Time in the West,11,7.7124,1.4263,0.0000
+Hara-Kiri,Parasite,8,8.5128,0.9398,0.2500
+Hara-Kiri,Prison Break,13,10.8896,1.1938,0.5000
+Hara-Kiri,Pulp Fiction,26,32.4505,0.8012,0.2500
+Hara-Kiri,Schindler's List,6,9.1434,0.6562,0.5000
+Hara-Kiri,Se7en,7,6.0632,1.1545,0.2000
+Hara-Kiri,Star Wars: Episode V - The Empire Strikes Back,13,13.8242,0.9404,0.2000
+Hara-Kiri,The Dark Knight,33,43.2916,0.7623,0.5000
+Hara-Kiri,The Departed,3,9.2889,0.3230,0.2000
+Hara-Kiri,The Godfather: Part II,8,11.3261,0.7063,0.2500
+Hara-Kiri,"The Good, the Bad and the Ugly",8,14.5518,0.5498,0.0000
+Hara-Kiri,The Intouchables,25,24.9078,1.0037,0.2000
+Hara-Kiri,The Lion King,17,12.4418,1.3664,0.2000
+Hara-Kiri,The Lord of the Rings,9,12.9996,0.6923,0.4000
+Hara-Kiri,The Lord of the Rings: The Fellowship of the Ring,27,31.6501,0.8531,0.4000
+Hara-Kiri,The Lord of the Rings: The Return of the King,40,31.0438,1.2885,0.4000
+Hara-Kiri,The Lord of the Rings: The Two Towers,6,5.1174,1.1725,0.4000
+Hara-Kiri,The Pianist,16,17.2681,0.9266,0.2000
+Hara-Kiri,The Shawshank Redemption,13,15.8372,0.8209,0.3333
+Hara-Kiri,The Silence of the Lambs,32,32.6203,0.9810,0.2000
+Hara-Kiri,Toy Story,8,5.7965,1.3802,0.0000
+Hara-Kiri,Whiplash,20,23.9862,0.8338,0.2500
+Hara-Kiri,Witness for the Prosecution,3,5.5297,0.5425,0.2000
+Harry Potter 1,Harry Potter 2,43,9.2653,4.6410,1.0000
+Harry Potter 1,Inception,10,11.5385,0.8667,0.2000
+Harry Potter 1,Interstellar,3,5.8006,0.5172,0.2000
+Harry Potter 1,It's a Wonderful Life,8,6.1612,1.2984,0.5000
+Harry Potter 1,Parasite,5,5.5027,0.9086,0.0000
+Harry Potter 1,Prison Break,5,7.0391,0.7103,0.0000
+Harry Potter 1,Pulp Fiction,21,20.9763,1.0011,0.0000
+Harry Potter 1,Schindler's List,5,5.9104,0.8460,0.0000
+Harry Potter 1,Star Wars: Episode V - The Empire Strikes Back,7,8.9361,0.7833,0.5000
+Harry Potter 1,The Dark Knight,16,27.9841,0.5718,0.0000
+Harry Potter 1,The Departed,4,6.0044,0.6662,0.0000
+Harry Potter 1,The Godfather: Part II,8,7.3213,1.0927,0.0000
+Harry Potter 1,"The Good, the Bad and the Ugly",7,9.4064,0.7442,0.0000
+Harry Potter 1,The Intouchables,15,16.1006,0.9316,0.0000
+Harry Potter 1,The Lion King,5,8.0425,0.6217,0.2000
+Harry Potter 1,The Lord of the Rings,38,8.4031,4.5222,0.4000
+Harry Potter 1,The Lord of the Rings: The Fellowship of the Ring,14,20.4589,0.6843,0.4000
+Harry Potter 1,The Lord of the Rings: The Return of the King,23,20.0670,1.1462,0.4000
+Harry Potter 1,The Pianist,5,11.1623,0.4479,0.0000
+Harry Potter 1,The Shawshank Redemption,17,10.2373,1.6606,0.0000
+Harry Potter 1,The Silence of the Lambs,20,21.0860,0.9485,0.0000
+Harry Potter 1,Whiplash,18,15.5049,1.1609,0.0000
+Harry Potter 2,High and Low,2,5.5433,0.3608,0.0000
+Harry Potter 2,Inception,62,58.2843,1.0638,0.2000
+Harry Potter 2,Inglourious Basterds,7,6.4144,1.0913,0.2000
+Harry Potter 2,Interstellar,27,29.3005,0.9215,0.2000
+Harry Potter 2,It's a Wonderful Life,36,31.1219,1.1567,0.5000
+Harry Potter 2,Joker,7,6.2561,1.1189,0.0000
+Harry Potter 2,Kanan Gill Comedy,7,17.5011,0.4000,0.0000
+Harry Potter 2,Léon: The Professional,15,18.5306,0.8095,0.0000
+Harry Potter 2,Modern Times,12,17.8971,0.6705,0.0000
+Harry Potter 2,Oldboy,3,5.1474,0.5828,0.0000
+Harry Potter 2,Once Upon a Time in America,12,15.2838,0.7851,0.0000
+Harry Potter 2,Once Upon a Time in the West,24,25.1826,0.9530,0.0000
+Harry Potter 2,One Flew Over the Cuckoo's Nest,13,15.9173,0.8167,0.0000
+Harry Potter 2,Parasite,30,27.7959,1.0793,0.0000
+Harry Potter 2,Princess Mononoke,6,12.4329,0.4826,0.5000
+Harry Potter 2,Prison Break,27,35.5566,0.7594,0.0000
+Harry Potter 2,Psycho,7,16.1549,0.4333,0.0000
+Harry Potter 2,Pulp Fiction,83,105.9571,0.7833,0.0000
+Harry Potter 2,Rear Window,2,5.3850,0.3714,0.0000
+Harry Potter 2,Saaho,9,11.7994,0.7627,0.0000
+Harry Potter 2,Schindler's List,26,29.8549,0.8709,0.0000
+Harry Potter 2,Se7en,12,19.7977,0.6061,0.0000
+Harry Potter 2,Seven Samurai,15,13.2248,1.1342,0.0000
+Harry Potter 2,Spider-Man: Into the Spider-Verse,11,7.8399,1.4031,0.2000
+Harry Potter 2,Star Wars: Episode IV - A New Hope,12,16.1549,0.7428,0.5000
+Harry Potter 2,Star Wars: Episode V - The Empire Strikes Back,47,45.1387,1.0412,0.5000
+Harry Potter 2,Star Wars: Episode VI - Return of the Jedi,7,8.4734,0.8261,0.5000
+Harry Potter 2,Taare Zameen Par,13,5.4642,2.3791,0.2500
+Harry Potter 2,Terminator 2: Judgment Day,3,6.8104,0.4405,0.0000
+Harry Potter 2,The Dark Knight,128,141.3554,0.9055,0.0000
+Harry Potter 2,The Dark Knight Rises,8,7.9983,1.0002,0.0000
+Harry Potter 2,The Departed,40,30.3300,1.3188,0.0000
+Harry Potter 2,The Godfather: Part II,32,36.9820,0.8653,0.0000
+Harry Potter 2,"The Good, the Bad and the Ugly",19,47.5144,0.3999,0.0000
+Harry Potter 2,The Great Dictator,8,5.3058,1.5078,0.0000
+Harry Potter 2,The Green Mile,13,10.3740,1.2531,0.2000
+Harry Potter 2,The Hunt,4,7.1272,0.5612,0.0000
+Harry Potter 2,The Intouchables,61,81.3288,0.7500,0.0000
+Harry Potter 2,The Lion King,41,40.6248,1.0092,0.2000
+Harry Potter 2,The Lives of Others,13,13.3832,0.9714,0.0000
+Harry Potter 2,The Lord of the Rings,32,42.4462,0.7539,0.4000
+Harry Potter 2,The Lord of the Rings: The Fellowship of the Ring,105,103.3438,1.0160,0.4000
+Harry Potter 2,The Lord of the Rings: The Return of the King,123,101.3641,1.2134,0.4000
+Harry Potter 2,The Lord of the Rings: The Two Towers,10,16.7092,0.5985,0.4000
+Harry Potter 2,The Pianist,44,56.3838,0.7804,0.0000
+Harry Potter 2,The Prestige,18,13.6208,1.3215,0.0000
+Harry Potter 2,The Shawshank Redemption,53,51.7115,1.0249,0.0000
+Harry Potter 2,The Shining,7,5.3850,1.2999,0.0000
+Harry Potter 2,The Silence of the Lambs,135,106.5115,1.2675,0.0000
+Harry Potter 2,The Usual Suspects,9,13.3832,0.6725,0.0000
+Harry Potter 2,The Wolf of Wall Street,10,8.3942,1.1913,0.0000
+Harry Potter 2,Toy Story,13,18.9266,0.6869,0.2000
+Harry Potter 2,Whiplash,67,78.3196,0.8555,0.0000
+Harry Potter 2,Witness for the Prosecution,18,18.0555,0.9969,0.0000
+Harry Potter 2,Your Name,7,5.3850,1.2999,0.2000
+High and Low,Inception,11,6.9034,1.5934,0.0000
+High and Low,Pulp Fiction,10,12.5499,0.7968,0.6667
+High and Low,Star Wars: Episode V - The Empire Strikes Back,9,5.3464,1.6834,0.0000
+High and Low,The Dark Knight,26,16.7426,1.5529,0.5000
+High and Low,"The Good, the Bad and the Ugly",1,5.6278,0.1777,0.0000
+High and Low,The Intouchables,17,9.6329,1.7648,0.2000
+High and Low,The Lord of the Rings,7,5.0275,1.3924,0.1667
+High and Low,The Lord of the Rings: The Fellowship of the Ring,17,12.2404,1.3888,0.1667
+High and Low,The Lord of the Rings: The Return of the King,19,12.0059,1.5826,0.1667
+High and Low,The Pianist,17,6.6783,2.5456,0.2000
+High and Low,The Shawshank Redemption,6,6.1249,0.9796,0.3333
+High and Low,The Silence of the Lambs,11,12.6156,0.8719,1.0000
+High and Low,Whiplash,18,9.2764,1.9404,0.2500
+Inception,Inglourious Basterds,16,7.9882,2.0030,0.2000
+Inception,Interstellar,119,36.4893,3.2612,0.5000
+Inception,It's a Wonderful Life,85,38.7576,2.1931,0.0000
+Inception,Joker,9,7.7910,1.1552,0.0000
+Inception,Kanan Gill Comedy,34,21.7950,1.5600,0.0000
+Inception,Life Is Beautiful,10,6.2131,1.6095,0.0000
+Inception,Léon: The Professional,37,23.0770,1.6033,0.2000
+Inception,Modern Times,29,22.2881,1.3011,0.0000
+Inception,Oldboy,11,6.4103,1.7160,0.2000
+Inception,Once Upon a Time in America,34,19.0336,1.7863,0.0000
+Inception,Once Upon a Time in the West,67,31.3611,2.1364,0.0000
+Inception,One Flew Over the Cuckoo's Nest,20,19.8226,1.0089,0.0000
+Inception,Parasite,30,34.6156,0.8667,0.0000
+Inception,Princess Mononoke,12,15.4833,0.7750,0.2000
+Inception,Prison Break,71,44.2803,1.6034,0.2000
+Inception,Psycho,20,20.1185,0.9941,0.0000
+Inception,Pulp Fiction,150,131.9534,1.1368,0.0000
+Inception,Rear Window,6,6.7062,0.8947,0.0000
+Inception,Saaho,27,14.6944,1.8374,0.2500
+Inception,Schindler's List,73,37.1797,1.9634,0.0000
+Inception,Se7en,28,24.6550,1.1357,0.0000
+Inception,Seven Samurai,15,16.4695,0.9108,0.2500
+Inception,Spider-Man: Into the Spider-Verse,13,9.7634,1.3315,0.5000
+Inception,Star Wars: Episode IV - A New Hope,19,20.1185,0.9444,0.5000
+Inception,Star Wars: Episode V - The Empire Strikes Back,92,56.2133,1.6366,0.5000
+Inception,Star Wars: Episode VI - Return of the Jedi,17,10.5523,1.6110,0.5000
+Inception,Taare Zameen Par,18,6.8048,2.6452,0.0000
+Inception,Terminator 2: Judgment Day,20,8.4813,2.3581,0.6667
+Inception,The Dark Knight,307,176.0364,1.7440,0.2000
+Inception,The Dark Knight Rises,11,9.9606,1.1044,0.2500
+Inception,The Departed,63,37.7714,1.6679,0.0000
+Inception,The Godfather: Part II,69,46.0555,1.4982,0.0000
+Inception,"The Good, the Bad and the Ugly",33,59.1719,0.5577,0.0000
+Inception,The Great Dictator,7,6.6075,1.0594,0.0000
+Inception,The Green Mile,19,12.9192,1.4707,0.0000
+Inception,The Hunt,11,8.8758,1.2393,0.0000
+Inception,The Intouchables,172,101.2826,1.6982,0.0000
+Inception,The Lion King,88,50.5920,1.7394,0.2000
+Inception,The Lives of Others,30,16.6668,1.8000,0.0000
+Inception,The Lord of the Rings,86,52.8602,1.6269,0.4000
+Inception,The Lord of the Rings: The Fellowship of the Ring,294,128.6989,2.2844,0.4000
+Inception,The Lord of the Rings: The Return of the King,104,126.2334,0.8239,0.4000
+Inception,The Lord of the Rings: The Two Towers,36,20.8088,1.7300,0.4000
+Inception,The Pianist,109,70.2173,1.5523,0.0000
+Inception,The Prestige,29,16.9626,1.7096,0.2000
+Inception,The Shawshank Redemption,90,64.3988,1.3975,0.0000
+Inception,The Shining,10,6.7062,1.4912,0.0000
+Inception,The Silence of the Lambs,190,132.6437,1.4324,0.0000
+Inception,The Usual Suspects,29,16.6668,1.7400,0.0000
+Inception,The Wolf of Wall Street,40,10.4537,3.8264,0.0000
+Inception,Toy Story,23,23.5701,0.9758,0.2000
+Inception,Vertigo,13,6.0158,2.1610,0.0000
+Inception,Whiplash,111,97.5350,1.1381,0.0000
+Inception,Witness for the Prosecution,27,22.4853,1.2008,0.0000
+Inception,Your Name,8,6.7062,1.1929,0.0000
+Indiana Jones and the Raiders of the Lost Ark,Pulp Fiction,3,6.0957,0.4922,0.0000
+Indiana Jones and the Raiders of the Lost Ark,The Dark Knight,5,8.1321,0.6148,0.2500
+Indiana Jones and the Raiders of the Lost Ark,The Lord of the Rings: The Fellowship of the Ring,8,5.9453,1.3456,0.5000
+Indiana Jones and the Raiders of the Lost Ark,The Lord of the Rings: The Return of the King,6,5.8314,1.0289,0.5000
+Indiana Jones and the Raiders of the Lost Ark,The Silence of the Lambs,7,6.1276,1.1424,0.0000
+Inglourious Basterds,Pulp Fiction,27,14.5220,1.8592,0.2500
+Inglourious Basterds,Star Wars: Episode V - The Empire Strikes Back,9,6.1865,1.4548,0.2000
+Inglourious Basterds,The Dark Knight,29,19.3736,1.4969,0.2000
+Inglourious Basterds,The Godfather: Part II,19,5.0686,3.7486,0.2500
+Inglourious Basterds,"The Good, the Bad and the Ugly",7,6.5121,1.0749,0.0000
+Inglourious Basterds,The Intouchables,15,11.1466,1.3457,0.2000
+Inglourious Basterds,The Lion King,4,5.5679,0.7184,0.5000
+Inglourious Basterds,The Lord of the Rings,10,5.8175,1.7190,0.4000
+Inglourious Basterds,The Lord of the Rings: The Fellowship of the Ring,13,14.1639,0.9178,0.4000
+Inglourious Basterds,The Lord of the Rings: The Return of the King,13,13.8925,0.9358,0.4000
+Inglourious Basterds,The Pianist,15,7.7277,1.9411,0.5000
+Inglourious Basterds,The Shawshank Redemption,15,7.0874,2.1164,0.3333
+Inglourious Basterds,The Silence of the Lambs,14,14.5980,0.9590,0.2000
+Inglourious Basterds,Whiplash,17,10.7342,1.5837,0.2500
+Interstellar,It's a Wonderful Life,49,19.4841,2.5149,0.2000
+Interstellar,Kanan Gill Comedy,28,10.9567,2.5555,0.0000
+Interstellar,Léon: The Professional,18,11.6012,1.5516,0.2000
+Interstellar,Modern Times,9,11.2046,0.8032,0.2500
+Interstellar,Once Upon a Time in America,24,9.5685,2.5082,0.2500
+Interstellar,Once Upon a Time in the West,29,15.7658,1.8394,0.0000
+Interstellar,One Flew Over the Cuckoo's Nest,6,9.9652,0.6021,0.3333
+Interstellar,Parasite,15,17.4018,0.8620,0.2500
+Interstellar,Princess Mononoke,4,7.7837,0.5139,0.2000
+Interstellar,Prison Break,37,22.2605,1.6621,0.2000
+Interstellar,Psycho,5,10.1139,0.4944,0.0000
+Interstellar,Pulp Fiction,94,66.3353,1.4170,0.2500
+Interstellar,Saaho,13,7.3871,1.7598,0.0000
+Interstellar,Schindler's List,27,18.6909,1.4446,0.2000
+Interstellar,Se7en,12,12.3945,0.9682,0.2000
+Interstellar,Seven Samurai,12,8.2795,1.4494,0.2500
+Interstellar,Star Wars: Episode IV - A New Hope,13,10.1139,1.2854,0.2000
+Interstellar,Star Wars: Episode V - The Empire Strikes Back,47,28.2594,1.6632,0.2000
+Interstellar,Star Wars: Episode VI - Return of the Jedi,15,5.3048,2.8276,0.2000
+Interstellar,The Dark Knight,128,88.4966,1.4464,0.2000
+Interstellar,The Dark Knight Rises,8,5.0074,1.5976,0.2500
+Interstellar,The Departed,40,18.9883,2.1066,0.2000
+Interstellar,The Godfather: Part II,36,23.1529,1.5549,0.2500
+Interstellar,"The Good, the Bad and the Ugly",18,29.7468,0.6051,0.0000
+Interstellar,The Green Mile,10,6.4947,1.5397,0.2000
+Interstellar,The Intouchables,72,50.9165,1.4141,0.2000
+Interstellar,The Lion King,33,25.4335,1.2975,0.5000
+Interstellar,The Lives of Others,15,8.3787,1.7903,0.2500
+Interstellar,The Lord of the Rings,53,26.5738,1.9944,0.4000
+Interstellar,The Lord of the Rings: The Fellowship of the Ring,122,64.6992,1.8856,0.4000
+Interstellar,The Lord of the Rings: The Return of the King,52,63.4597,0.8194,0.4000
+Interstellar,The Lord of the Rings: The Two Towers,18,10.4609,1.7207,0.4000
+Interstellar,The Pianist,55,35.2995,1.5581,0.2000
+Interstellar,The Prestige,14,8.5274,1.6418,0.5000
+Interstellar,The Shawshank Redemption,31,32.3744,0.9575,0.3333
+Interstellar,The Silence of the Lambs,76,66.6823,1.1397,0.2000
+Interstellar,The Usual Suspects,7,8.3787,0.8355,0.2000
+Interstellar,The Wolf of Wall Street,18,5.2553,3.4251,0.0000
+Interstellar,Toy Story,9,11.8491,0.7595,0.2000
+Interstellar,Whiplash,48,49.0326,0.9789,0.2500
+Interstellar,Witness for the Prosecution,17,11.3038,1.5039,0.2000
+It's a Wonderful Life,Kanan Gill Comedy,13,11.6378,1.1170,0.0000
+It's a Wonderful Life,Léon: The Professional,20,12.3224,1.6231,0.2000
+It's a Wonderful Life,Modern Times,23,11.9011,1.9326,0.2500
+It's a Wonderful Life,Once Upon a Time in America,13,10.1633,1.2791,0.2500
+It's a Wonderful Life,Once Upon a Time in the West,39,16.7458,2.3289,0.0000
+It's a Wonderful Life,One Flew Over the Cuckoo's Nest,11,10.5846,1.0392,0.3333
+It's a Wonderful Life,Parasite,11,18.4836,0.5951,0.2500
+It's a Wonderful Life,Princess Mononoke,7,8.2676,0.8467,0.2000
+It's a Wonderful Life,Prison Break,32,23.6442,1.3534,0.2000
+It's a Wonderful Life,Psycho,11,10.7426,1.0240,0.0000
+It's a Wonderful Life,Pulp Fiction,68,70.4588,0.9651,0.2500
+It's a Wonderful Life,Saaho,11,7.8463,1.4019,0.0000
+It's a Wonderful Life,Schindler's List,22,19.8527,1.1082,0.2000
+It's a Wonderful Life,Se7en,19,13.1649,1.4432,0.2000
+It's a Wonderful Life,Seven Samurai,6,8.7942,0.6823,0.2500
+It's a Wonderful Life,Spider-Man: Into the Spider-Verse,7,5.2133,1.3427,0.0000
+It's a Wonderful Life,Star Wars: Episode IV - A New Hope,5,10.7426,0.4654,0.2000
+It's a Wonderful Life,Star Wars: Episode V - The Empire Strikes Back,53,30.0161,1.7657,0.2000
+It's a Wonderful Life,Star Wars: Episode VI - Return of the Jedi,4,5.6346,0.7099,0.2000
+It's a Wonderful Life,The Dark Knight,131,93.9977,1.3937,0.2000
+It's a Wonderful Life,The Dark Knight Rises,9,5.3186,1.6922,0.2500
+It's a Wonderful Life,The Departed,43,20.1687,2.1320,0.2000
+It's a Wonderful Life,The Godfather: Part II,37,24.5921,1.5045,0.2500
+It's a Wonderful Life,"The Good, the Bad and the Ugly",21,31.5959,0.6646,0.0000
+It's a Wonderful Life,The Green Mile,5,6.8984,0.7248,0.5000
+It's a Wonderful Life,The Intouchables,68,54.0816,1.2574,0.2000
+It's a Wonderful Life,The Lion King,33,27.0145,1.2216,0.2000
+It's a Wonderful Life,The Lives of Others,15,8.8995,1.6855,0.2500
+It's a Wonderful Life,The Lord of the Rings,33,28.2256,1.1691,0.4000
+It's a Wonderful Life,The Lord of the Rings: The Fellowship of the Ring,124,68.7210,1.8044,0.4000
+It's a Wonderful Life,The Lord of the Rings: The Return of the King,78,67.4045,1.1572,0.4000
+It's a Wonderful Life,The Lord of the Rings: The Two Towers,14,11.1112,1.2600,0.4000
+It's a Wonderful Life,The Pianist,52,37.4938,1.3869,0.2000
+It's a Wonderful Life,The Prestige,17,9.0575,1.8769,0.2000
+It's a Wonderful Life,The Shawshank Redemption,41,34.3868,1.1923,0.3333
+It's a Wonderful Life,The Silence of the Lambs,92,70.8274,1.2989,0.2000
+It's a Wonderful Life,The Usual Suspects,12,8.8995,1.3484,0.2000
+It's a Wonderful Life,The Wolf of Wall Street,15,5.5819,2.6872,0.0000
+It's a Wonderful Life,Toy Story,6,12.5857,0.4767,0.0000
+It's a Wonderful Life,Whiplash,59,52.0805,1.1329,0.2500
+It's a Wonderful Life,Witness for the Prosecution,16,12.0064,1.3326,0.2000
+Joker,Pulp Fiction,32,14.1635,2.2593,0.6667
+Joker,Star Wars: Episode V - The Empire Strikes Back,13,6.0338,2.1545,0.0000
+Joker,The Dark Knight,20,18.8952,1.0585,0.5000
+Joker,"The Good, the Bad and the Ugly",6,6.3513,0.9447,0.0000
+Joker,The Intouchables,25,10.8714,2.2996,0.2000
+Joker,The Lion King,6,5.4304,1.1049,0.2000
+Joker,The Lord of the Rings,8,5.6739,1.4100,0.1667
+Joker,The Lord of the Rings: The Fellowship of the Ring,18,13.8141,1.3030,0.1667
+Joker,The Lord of the Rings: The Return of the King,22,13.5495,1.6237,0.1667
+Joker,The Pianist,11,7.5369,1.4595,0.2000
+Joker,The Shawshank Redemption,16,6.9124,2.3147,0.3333
+Joker,The Silence of the Lambs,17,14.2376,1.1940,1.0000
+Joker,Whiplash,19,10.4691,1.8149,0.2500
+Kanan Gill Comedy,Léon: The Professional,10,6.9294,1.4431,0.0000
+Kanan Gill Comedy,Modern Times,9,6.6925,1.3448,0.5000
+Kanan Gill Comedy,Once Upon a Time in America,10,5.7153,1.7497,0.0000
+Kanan Gill Comedy,Once Upon a Time in the West,13,9.4169,1.3805,0.0000
+Kanan Gill Comedy,One Flew Over the Cuckoo's Nest,9,5.9522,1.5121,0.0000
+Kanan Gill Comedy,Parasite,10,10.3941,0.9621,0.0000
+Kanan Gill Comedy,Prison Break,25,13.2961,1.8802,0.0000
+Kanan Gill Comedy,Psycho,3,6.0410,0.4966,0.0000
+Kanan Gill Comedy,Pulp Fiction,37,39.6219,0.9338,0.0000
+Kanan Gill Comedy,Schindler's List,16,11.1640,1.4332,0.0000
+Kanan Gill Comedy,Se7en,12,7.4032,1.6209,0.0000
+Kanan Gill Comedy,Star Wars: Episode IV - A New Hope,5,6.0410,0.8277,0.0000
+Kanan Gill Comedy,Star Wars: Episode V - The Empire Strikes Back,18,16.8793,1.0664,0.0000
+Kanan Gill Comedy,The Dark Knight,72,52.8588,1.3621,0.0000
+Kanan Gill Comedy,The Departed,17,11.3417,1.4989,0.0000
+Kanan Gill Comedy,The Godfather: Part II,13,13.8292,0.9400,0.0000
+Kanan Gill Comedy,"The Good, the Bad and the Ugly",5,17.7677,0.2814,0.0000
+Kanan Gill Comedy,The Intouchables,77,30.4123,2.5319,0.3333
+Kanan Gill Comedy,The Lion King,18,15.1913,1.1849,0.0000
+Kanan Gill Comedy,The Lives of Others,9,5.0046,1.7984,0.0000
+Kanan Gill Comedy,The Lord of the Rings,26,15.8724,1.6381,0.0000
+Kanan Gill Comedy,The Lord of the Rings: The Fellowship of the Ring,66,38.6446,1.7079,0.0000
+Kanan Gill Comedy,The Lord of the Rings: The Return of the King,41,37.9043,1.0817,0.0000
+Kanan Gill Comedy,The Lord of the Rings: The Two Towers,7,6.2483,1.1203,0.0000
+Kanan Gill Comedy,The Pianist,35,21.0843,1.6600,0.0000
+Kanan Gill Comedy,The Prestige,8,5.0934,1.5707,0.0000
+Kanan Gill Comedy,The Shawshank Redemption,28,19.3371,1.4480,0.0000
+Kanan Gill Comedy,The Silence of the Lambs,50,39.8292,1.2554,0.0000
+Kanan Gill Comedy,The Usual Suspects,11,5.0046,2.1980,0.0000
+Kanan Gill Comedy,Toy Story,12,7.0774,1.6955,0.3333
+Kanan Gill Comedy,Whiplash,39,29.2870,1.3316,0.0000
+Kanan Gill Comedy,Witness for the Prosecution,12,6.7517,1.7773,0.0000
+Life Is Beautiful,Pulp Fiction,9,11.2949,0.7968,0.2500
+Life Is Beautiful,The Dark Knight,20,15.0683,1.3273,0.2000
+Life Is Beautiful,"The Good, the Bad and the Ugly",6,5.0650,1.1846,0.0000
+Life Is Beautiful,The Intouchables,13,8.6696,1.4995,0.5000
+Life Is Beautiful,The Lord of the Rings: The Fellowship of the Ring,12,11.0163,1.0893,0.1667
+Life Is Beautiful,The Lord of the Rings: The Return of the King,14,10.8053,1.2957,0.1667
+Life Is Beautiful,The Pianist,9,6.0105,1.4974,0.2000
+Life Is Beautiful,The Shawshank Redemption,3,5.5124,0.5442,0.3333
+Life Is Beautiful,The Silence of the Lambs,16,11.3540,1.4092,0.2000
+Life Is Beautiful,Whiplash,18,8.3488,2.1560,0.2500
+Léon: The Professional,Modern Times,9,7.0862,1.2701,0.2500
+Léon: The Professional,Once Upon a Time in America,11,6.0515,1.8177,0.6667
+Léon: The Professional,Once Upon a Time in the West,13,9.9708,1.3038,0.0000
+Léon: The Professional,One Flew Over the Cuckoo's Nest,6,6.3023,0.9520,0.3333
+Léon: The Professional,Parasite,11,11.0055,0.9995,0.2500
+Léon: The Professional,Prison Break,22,14.0783,1.5627,1.0000
+Léon: The Professional,Psycho,7,6.3964,1.0944,0.0000
+Léon: The Professional,Pulp Fiction,53,41.9526,1.2633,0.6667
+Léon: The Professional,Schindler's List,16,11.8207,1.3536,0.2000
+Léon: The Professional,Se7en,11,7.8387,1.4033,0.5000
+Léon: The Professional,Seven Samurai,5,5.2362,0.9549,0.6667
+Léon: The Professional,Star Wars: Episode IV - A New Hope,6,6.3964,0.9380,0.2000
+Léon: The Professional,Star Wars: Episode V - The Empire Strikes Back,41,17.8722,2.2941,0.2000
+Léon: The Professional,The Dark Knight,79,55.9681,1.4115,1.0000
+Léon: The Professional,The Departed,16,12.0088,1.3324,0.5000
+Léon: The Professional,The Godfather: Part II,25,14.6426,1.7073,0.6667
+Léon: The Professional,"The Good, the Bad and the Ugly",12,18.8128,0.6379,0.0000
+Léon: The Professional,The Intouchables,43,32.2013,1.3354,0.2000
+Léon: The Professional,The Lion King,25,16.0850,1.5542,0.2000
+Léon: The Professional,The Lives of Others,8,5.2989,1.5097,0.2500
+Léon: The Professional,The Lord of the Rings,24,16.8061,1.4281,0.4000
+Léon: The Professional,The Lord of the Rings: The Fellowship of the Ring,79,40.9179,1.9307,0.4000
+Léon: The Professional,The Lord of the Rings: The Return of the King,49,40.1340,1.2209,0.4000
+Léon: The Professional,The Lord of the Rings: The Two Towers,17,6.6158,2.5696,0.4000
+Léon: The Professional,The Pianist,39,22.3245,1.7470,0.2000
+Léon: The Professional,The Prestige,12,5.3930,2.2251,0.2000
+Léon: The Professional,The Shawshank Redemption,45,20.4746,2.1978,0.3333
+Léon: The Professional,The Silence of the Lambs,56,42.1720,1.3279,0.5000
+Léon: The Professional,The Usual Suspects,12,5.2989,2.2646,0.5000
+Léon: The Professional,Toy Story,15,7.4938,2.0017,0.0000
+Léon: The Professional,Whiplash,45,31.0098,1.4512,0.2500
+Léon: The Professional,Witness for the Prosecution,7,7.1489,0.9792,0.5000
+Memento,Pulp Fiction,13,8.6057,1.5106,0.0000
+Memento,The Dark Knight,15,11.4806,1.3065,0.0000
+Memento,The Intouchables,5,6.6054,0.7570,0.0000
+Memento,The Lord of the Rings: The Fellowship of the Ring,11,8.3934,1.3106,0.0000
+Memento,The Lord of the Rings: The Return of the King,8,8.2326,0.9717,0.0000
+Memento,The Silence of the Lambs,6,8.6507,0.6936,0.2500
+Memento,Whiplash,8,6.3610,1.2577,0.0000
+Modern Times,Once Upon a Time in America,8,5.8446,1.3688,0.3333
+Modern Times,Once Upon a Time in the West,17,9.6299,1.7653,0.0000
+Modern Times,One Flew Over the Cuckoo's Nest,7,6.0868,1.1500,0.5000
+Modern Times,Parasite,3,10.6292,0.2822,0.3333
+Modern Times,Prison Break,32,13.5969,2.3535,0.2500
+Modern Times,Psycho,8,6.1777,1.2950,0.0000
+Modern Times,Pulp Fiction,46,40.5183,1.1353,0.3333
+Modern Times,Schindler's List,15,11.4166,1.3139,0.2500
+Modern Times,Se7en,14,7.5707,1.8492,0.2500
+Modern Times,Seven Samurai,7,5.0572,1.3842,0.3333
+Modern Times,Star Wars: Episode IV - A New Hope,3,6.1777,0.4856,0.0000
+Modern Times,Star Wars: Episode V - The Empire Strikes Back,30,17.2612,1.7380,0.0000
+Modern Times,The Dark Knight,23,54.0547,0.4255,0.2500
+Modern Times,The Departed,23,11.5983,1.9831,0.2500
+Modern Times,The Godfather: Part II,22,14.1420,1.5556,0.3333
+Modern Times,"The Good, the Bad and the Ugly",14,18.1696,0.7705,0.0000
+Modern Times,The Intouchables,49,31.1004,1.5755,0.6667
+Modern Times,The Lion King,23,15.5350,1.4805,0.2500
+Modern Times,The Lives of Others,10,5.1178,1.9540,0.3333
+Modern Times,The Lord of the Rings,28,16.2315,1.7250,0.2000
+Modern Times,The Lord of the Rings: The Fellowship of the Ring,47,39.5190,1.1893,0.2000
+Modern Times,The Lord of the Rings: The Return of the King,46,38.7619,1.1867,0.2000
+Modern Times,The Lord of the Rings: The Two Towers,10,6.3897,1.5650,0.2000
+Modern Times,The Pianist,31,21.5613,1.4378,0.2500
+Modern Times,The Prestige,7,5.2086,1.3439,0.2500
+Modern Times,The Shawshank Redemption,23,19.7746,1.1631,0.5000
+Modern Times,The Silence of the Lambs,67,40.7303,1.6450,0.2500
+Modern Times,The Usual Suspects,8,5.1178,1.5632,0.2500
+Modern Times,Toy Story,8,7.2376,1.1053,0.2500
+Modern Times,Whiplash,55,29.9496,1.8364,0.3333
+Modern Times,Witness for the Prosecution,16,6.9045,2.3173,0.2500
+Oldboy,Pulp Fiction,9,11.6535,0.7723,0.2500
+Oldboy,The Dark Knight,18,15.5467,1.1578,0.5000
+Oldboy,"The Good, the Bad and the Ugly",2,5.2258,0.3827,0.0000
+Oldboy,The Intouchables,15,8.9448,1.6770,0.2000
+Oldboy,The Lord of the Rings: The Fellowship of the Ring,26,11.3661,2.2875,0.4000
+Oldboy,The Lord of the Rings: The Return of the King,20,11.1483,1.7940,0.4000
+Oldboy,The Pianist,10,6.2013,1.6126,0.2000
+Oldboy,The Shawshank Redemption,6,5.6874,1.0550,0.3333
+Oldboy,The Silence of the Lambs,11,11.7145,0.9390,0.2000
+Oldboy,Whiplash,11,8.6138,1.2770,0.2500
+Once Upon a Time in America,Once Upon a Time in the West,14,8.2238,1.7024,0.0000
+Once Upon a Time in America,One Flew Over the Cuckoo's Nest,5,5.1980,0.9619,0.5000
+Once Upon a Time in America,Parasite,15,9.0772,1.6525,0.3333
+Once Upon a Time in America,Prison Break,20,11.6116,1.7224,0.6667
+Once Upon a Time in America,Psycho,5,5.2756,0.9478,0.0000
+Once Upon a Time in America,Pulp Fiction,28,34.6019,0.8092,1.0000
+Once Upon a Time in America,Schindler's List,18,9.7496,1.8462,0.2500
+Once Upon a Time in America,Se7en,11,6.4652,1.7014,0.6667
+Once Upon a Time in America,Star Wars: Episode IV - A New Hope,10,5.2756,1.8955,0.0000
+Once Upon a Time in America,Star Wars: Episode V - The Empire Strikes Back,19,14.7407,1.2889,0.0000
+Once Upon a Time in America,The Dark Knight,77,46.1617,1.6680,0.6667
+Once Upon a Time in America,The Departed,22,9.9047,2.2212,0.6667
+Once Upon a Time in America,The Godfather: Part II,7,12.0770,0.5796,1.0000
+Once Upon a Time in America,"The Good, the Bad and the Ugly",5,15.5165,0.3222,0.0000
+Once Upon a Time in America,The Intouchables,54,26.5592,2.0332,0.2500
+Once Upon a Time in America,The Lion King,19,13.2666,1.4322,0.2500
+Once Upon a Time in America,The Lord of the Rings,24,13.8614,1.7314,0.2000
+Once Upon a Time in America,The Lord of the Rings: The Fellowship of the Ring,50,33.7485,1.4815,0.2000
+Once Upon a Time in America,The Lord of the Rings: The Return of the King,36,33.1020,1.0875,0.2000
+Once Upon a Time in America,The Lord of the Rings: The Two Towers,10,5.4567,1.8326,0.2000
+Once Upon a Time in America,The Pianist,35,18.4130,1.9008,0.2500
+Once Upon a Time in America,The Shawshank Redemption,26,16.8872,1.5396,0.5000
+Once Upon a Time in America,The Silence of the Lambs,46,34.7829,1.3225,0.6667
+Once Upon a Time in America,Toy Story,9,6.1808,1.4561,0.0000
+Once Upon a Time in America,Whiplash,49,25.5764,1.9158,0.3333
+Once Upon a Time in America,Witness for the Prosecution,12,5.8963,2.0352,0.6667
+Once Upon a Time in the West,One Flew Over the Cuckoo's Nest,8,8.5647,0.9341,0.0000
+Once Upon a Time in the West,Parasite,19,14.9562,1.2704,0.0000
+Once Upon a Time in the West,Princess Mononoke,7,6.6898,1.0464,0.0000
+Once Upon a Time in the West,Prison Break,30,19.1320,1.5681,0.0000
+Once Upon a Time in the West,Psycho,8,8.6925,0.9203,0.0000
+Once Upon a Time in the West,Pulp Fiction,62,57.0125,1.0875,0.0000
+Once Upon a Time in the West,Saaho,11,6.3489,1.7326,0.0000
+Once Upon a Time in the West,Schindler's List,24,16.0640,1.4940,0.0000
+Once Upon a Time in the West,Se7en,17,10.6526,1.5959,0.0000
+Once Upon a Time in the West,Seven Samurai,12,7.1159,1.6864,0.0000
+Once Upon a Time in the West,Star Wars: Episode IV - A New Hope,5,8.6925,0.5752,0.0000
+Once Upon a Time in the West,Star Wars: Episode V - The Empire Strikes Back,34,24.2878,1.3999,0.0000
+Once Upon a Time in the West,The Dark Knight,128,76.0592,1.6829,0.0000
+Once Upon a Time in the West,The Departed,29,16.3197,1.7770,0.0000
+Once Upon a Time in the West,The Godfather: Part II,31,19.8990,1.5579,0.0000
+Once Upon a Time in the West,"The Good, the Bad and the Ugly",10,25.5661,0.3911,1.0000
+Once Upon a Time in the West,The Green Mile,8,5.5819,1.4332,0.0000
+Once Upon a Time in the West,The Intouchables,79,43.7607,1.8053,0.0000
+Once Upon a Time in the West,The Lion King,37,21.8590,1.6927,0.0000
+Once Upon a Time in the West,The Lives of Others,15,7.2011,2.0830,0.0000
+Once Upon a Time in the West,The Lord of the Rings,35,22.8391,1.5325,0.0000
+Once Upon a Time in the West,The Lord of the Rings: The Fellowship of the Ring,101,55.6063,1.8163,0.0000
+Once Upon a Time in the West,The Lord of the Rings: The Return of the King,44,54.5411,0.8067,0.0000
+Once Upon a Time in the West,The Lord of the Rings: The Two Towers,16,8.9908,1.7796,0.0000
+Once Upon a Time in the West,The Pianist,32,30.3385,1.0548,0.0000
+Once Upon a Time in the West,The Prestige,8,7.3290,1.0916,0.0000
+Once Upon a Time in the West,The Shawshank Redemption,34,27.8245,1.2219,0.0000
+Once Upon a Time in the West,The Silence of the Lambs,89,57.3107,1.5529,0.0000
+Once Upon a Time in the West,The Usual Suspects,13,7.2011,1.8053,0.0000
+Once Upon a Time in the West,Toy Story,16,10.1838,1.5711,0.0000
+Once Upon a Time in the West,Whiplash,44,42.1415,1.0441,0.0000
+Once Upon a Time in the West,Witness for the Prosecution,18,9.7151,1.8528,0.0000
+One Flew Over the Cuckoo's Nest,Parasite,8,9.4534,0.8463,0.5000
+One Flew Over the Cuckoo's Nest,Prison Break,15,12.0929,1.2404,0.3333
+One Flew Over the Cuckoo's Nest,Psycho,5,5.4943,0.9100,0.0000
+One Flew Over the Cuckoo's Nest,Pulp Fiction,37,36.0362,1.0267,0.5000
+One Flew Over the Cuckoo's Nest,Schindler's List,11,10.1537,1.0833,0.3333
+One Flew Over the Cuckoo's Nest,Se7en,10,6.7332,1.4852,0.3333
+One Flew Over the Cuckoo's Nest,Star Wars: Episode IV - A New Hope,9,5.4943,1.6381,0.0000
+One Flew Over the Cuckoo's Nest,Star Wars: Episode V - The Empire Strikes Back,16,15.3517,1.0422,0.0000
+One Flew Over the Cuckoo's Nest,The Dark Knight,51,48.0752,1.0608,0.3333
+One Flew Over the Cuckoo's Nest,The Departed,8,10.3153,0.7755,0.3333
+One Flew Over the Cuckoo's Nest,The Godfather: Part II,9,12.5776,0.7156,0.5000
+One Flew Over the Cuckoo's Nest,"The Good, the Bad and the Ugly",2,16.1597,0.1238,0.0000
+One Flew Over the Cuckoo's Nest,The Intouchables,42,27.6601,1.5184,0.3333
+One Flew Over the Cuckoo's Nest,The Lion King,17,13.8166,1.2304,0.3333
+One Flew Over the Cuckoo's Nest,The Lord of the Rings,11,14.4360,0.7620,0.2500
+One Flew Over the Cuckoo's Nest,The Lord of the Rings: The Fellowship of the Ring,33,35.1474,0.9389,0.2500
+One Flew Over the Cuckoo's Nest,The Lord of the Rings: The Return of the King,35,34.4741,1.0153,0.2500
+One Flew Over the Cuckoo's Nest,The Lord of the Rings: The Two Towers,3,5.6828,0.5279,0.2500
+One Flew Over the Cuckoo's Nest,The Pianist,20,19.1762,1.0430,0.3333
+One Flew Over the Cuckoo's Nest,The Shawshank Redemption,21,17.5872,1.1941,1.0000
+One Flew Over the Cuckoo's Nest,The Silence of the Lambs,32,36.2247,0.8834,0.3333
+One Flew Over the Cuckoo's Nest,Toy Story,11,6.4370,1.7089,0.0000
+One Flew Over the Cuckoo's Nest,Whiplash,23,26.6366,0.8635,0.5000
+One Flew Over the Cuckoo's Nest,Witness for the Prosecution,4,6.1407,0.6514,0.3333
+Parasite,Princess Mononoke,11,7.3840,1.4897,0.0000
+Parasite,Prison Break,19,21.1174,0.8997,0.2500
+Parasite,Psycho,14,9.5945,1.4592,0.2500
+Parasite,Pulp Fiction,50,62.9288,0.7945,0.3333
+Parasite,Saaho,13,7.0078,1.8551,0.3333
+Parasite,Schindler's List,14,17.7311,0.7896,0.2500
+Parasite,Se7en,12,11.7580,1.0206,0.2500
+Parasite,Seven Samurai,10,7.8543,1.2732,0.3333
+Parasite,Star Wars: Episode IV - A New Hope,11,9.5945,1.1465,0.0000
+Parasite,Star Wars: Episode V - The Empire Strikes Back,31,26.8083,1.1564,0.0000
+Parasite,Star Wars: Episode VI - Return of the Jedi,5,5.0324,0.9936,0.0000
+Parasite,The Dark Knight,56,83.9522,0.6670,0.2500
+Parasite,The Departed,13,18.0133,0.7217,0.6667
+Parasite,The Godfather: Part II,12,21.9640,0.5463,0.3333
+Parasite,"The Good, the Bad and the Ugly",28,28.2192,0.9922,0.0000
+Parasite,The Green Mile,4,6.1612,0.6492,0.2500
+Parasite,The Intouchables,42,48.3019,0.8695,0.2500
+Parasite,The Lion King,20,24.1274,0.8289,0.2500
+Parasite,The Lives of Others,9,7.9484,1.1323,1.0000
+Parasite,The Lord of the Rings,19,25.2092,0.7537,0.2000
+Parasite,The Lord of the Rings: The Fellowship of the Ring,50,61.3768,0.8146,0.2000
+Parasite,The Lord of the Rings: The Return of the King,70,60.2010,1.1628,0.2000
+Parasite,The Lord of the Rings: The Two Towers,12,9.9238,1.2092,0.2000
+Parasite,The Pianist,38,33.4868,1.1348,0.2500
+Parasite,The Prestige,7,8.0895,0.8653,0.2500
+Parasite,The Shawshank Redemption,29,30.7119,0.9443,0.5000
+Parasite,The Silence of the Lambs,90,63.2581,1.4227,0.6667
+Parasite,The Usual Suspects,10,7.9484,1.2581,0.2500
+Parasite,Toy Story,12,11.2407,1.0676,0.0000
+Parasite,Whiplash,62,46.5147,1.3329,0.3333
+Parasite,Witness for the Prosecution,13,10.7233,1.2123,0.2500
+Paths of Glory,Pulp Fiction,9,8.2471,1.0913,0.3333
+Paths of Glory,The Dark Knight,22,11.0023,1.9996,0.2500
+Paths of Glory,The Intouchables,9,6.3302,1.4218,0.2500
+Paths of Glory,The Lord of the Rings: The Fellowship of the Ring,14,8.0437,1.7405,0.2000
+Paths of Glory,The Lord of the Rings: The Return of the King,6,7.8896,0.7605,0.2000
+Paths of Glory,The Silence of the Lambs,8,8.2902,0.9650,0.2500
+Paths of Glory,Whiplash,10,6.0959,1.6404,0.3333
+Princess Mononoke,Prison Break,12,9.4457,1.2704,0.0000
+Princess Mononoke,Pulp Fiction,27,28.1477,0.9592,0.0000
+Princess Mononoke,Schindler's List,9,7.9310,1.1348,0.0000
+Princess Mononoke,Se7en,5,5.2593,0.9507,0.0000
+Princess Mononoke,Star Wars: Episode V - The Empire Strikes Back,6,11.9912,0.5004,0.5000
+Princess Mononoke,The Dark Knight,38,37.5513,1.0120,0.0000
+Princess Mononoke,The Departed,5,8.0572,0.6206,0.0000
+Princess Mononoke,The Godfather: Part II,11,9.8243,1.1197,0.0000
+Princess Mononoke,"The Good, the Bad and the Ugly",10,12.6223,0.7923,0.0000
+Princess Mononoke,The Intouchables,16,21.6051,0.7406,0.0000
+Princess Mononoke,The Lion King,16,10.7920,1.4826,0.5000
+Princess Mononoke,The Lord of the Rings,13,11.2759,1.1529,0.4000
+Princess Mononoke,The Lord of the Rings: The Fellowship of the Ring,31,27.4534,1.1292,0.4000
+Princess Mononoke,The Lord of the Rings: The Return of the King,41,26.9275,1.5226,0.4000
+Princess Mononoke,The Pianist,13,14.9784,0.8679,0.0000
+Princess Mononoke,The Shawshank Redemption,18,13.7372,1.3103,0.0000
+Princess Mononoke,The Silence of the Lambs,29,28.2949,1.0249,0.0000
+Princess Mononoke,Toy Story,6,5.0279,1.1933,0.5000
+Princess Mononoke,Whiplash,26,20.8057,1.2497,0.0000
+Prison Break,Psycho,19,12.2733,1.5481,0.0000
+Prison Break,Pulp Fiction,107,80.4987,1.3292,0.6667
+Prison Break,Saaho,10,8.9644,1.1155,0.2500
+Prison Break,Schindler's List,44,22.6816,1.9399,0.2000
+Prison Break,Se7en,20,15.0409,1.3297,0.5000
+Prison Break,Seven Samurai,20,10.0473,1.9906,0.6667
+Prison Break,Spider-Man: Into the Spider-Verse,16,5.9562,2.6863,0.2000
+Prison Break,Star Wars: Episode IV - A New Hope,10,12.2733,0.8148,0.2000
+Prison Break,Star Wars: Episode V - The Empire Strikes Back,59,34.2932,1.7205,0.2000
+Prison Break,Star Wars: Episode VI - Return of the Jedi,13,6.4375,2.0194,0.2000
+Prison Break,Terminator 2: Judgment Day,9,5.1741,1.7394,0.2500
+Prison Break,The Dark Knight,171,107.3918,1.5923,1.0000
+Prison Break,The Dark Knight Rises,7,6.0765,1.1520,0.6667
+Prison Break,The Departed,51,23.0426,2.2133,0.5000
+Prison Break,The Godfather: Part II,36,28.0963,1.2813,0.6667
+Prison Break,"The Good, the Bad and the Ugly",19,36.0981,0.5263,0.0000
+Prison Break,The Green Mile,14,7.8814,1.7763,0.5000
+Prison Break,The Hunt,4,5.4147,0.7387,0.3333
+Prison Break,The Intouchables,116,61.7879,1.8774,0.2000
+Prison Break,The Lion King,48,30.8639,1.5552,0.2000
+Prison Break,The Lives of Others,13,10.1676,1.2786,0.2500
+Prison Break,The Lord of the Rings,47,32.2476,1.4575,0.4000
+Prison Break,The Lord of the Rings: The Fellowship of the Ring,129,78.5133,1.6430,0.4000
+Prison Break,The Lord of the Rings: The Return of the King,82,77.0092,1.0648,0.4000
+Prison Break,The Lord of the Rings: The Two Towers,18,12.6945,1.4179,0.4000
+Prison Break,The Pianist,68,42.8364,1.5874,0.2000
+Prison Break,The Prestige,20,10.3481,1.9327,0.2000
+Prison Break,The Shawshank Redemption,47,39.2867,1.1963,0.3333
+Prison Break,The Silence of the Lambs,137,80.9199,1.6930,0.5000
+Prison Break,The Usual Suspects,18,10.1676,1.7703,0.5000
+Prison Break,The Wolf of Wall Street,9,6.3773,1.4112,0.2000
+Prison Break,Toy Story,24,14.3791,1.6691,0.0000
+Prison Break,Whiplash,89,59.5017,1.4958,0.2500
+Prison Break,Witness for the Prosecution,25,13.7173,1.8225,0.5000
+Psycho,Pulp Fiction,41,36.5740,1.1210,0.0000
+Psycho,Schindler's List,13,10.3052,1.2615,0.0000
+Psycho,Se7en,9,6.8337,1.3170,0.2000
+Psycho,Star Wars: Episode IV - A New Hope,15,5.5763,2.6900,0.0000
+Psycho,Star Wars: Episode V - The Empire Strikes Back,20,15.5809,1.2836,0.0000
+Psycho,The Dark Knight,47,48.7927,0.9633,0.0000
+Psycho,The Departed,14,10.4692,1.3372,0.2000
+Psycho,The Godfather: Part II,14,12.7654,1.0967,0.0000
+Psycho,"The Good, the Bad and the Ugly",11,16.4009,0.6707,0.0000
+Psycho,The Intouchables,30,28.0729,1.0686,0.0000
+Psycho,The Lion King,12,14.0228,0.8558,0.0000
+Psycho,The Lord of the Rings,16,14.6515,1.0920,0.0000
+Psycho,The Lord of the Rings: The Fellowship of the Ring,29,35.6720,0.8130,0.0000
+Psycho,The Lord of the Rings: The Return of the King,55,34.9886,1.5719,0.0000
+Psycho,The Lord of the Rings: The Two Towers,4,5.7677,0.6935,0.0000
+Psycho,The Pianist,41,19.4624,2.1066,0.0000
+Psycho,The Shawshank Redemption,25,17.8497,1.4006,0.0000
+Psycho,The Silence of the Lambs,41,36.7654,1.1152,0.2000
+Psycho,Toy Story,11,6.5330,1.6838,0.0000
+Psycho,Whiplash,33,27.0342,1.2207,0.0000
+Psycho,Witness for the Prosecution,8,6.2323,1.2836,0.2000
+Pulp Fiction,Rear Window,14,12.1913,1.1484,0.0000
+Pulp Fiction,Requiem for a Dream,4,6.0957,0.6562,0.5000
+Pulp Fiction,Reservoir Dogs,8,6.4542,1.2395,0.3333
+Pulp Fiction,Saaho,34,26.7134,1.2728,0.0000
+Pulp Fiction,Schindler's List,67,67.5902,0.9913,0.2500
+Pulp Fiction,Se7en,42,44.8211,0.9371,0.6667
+Pulp Fiction,Seven Samurai,44,29.9405,1.4696,0.3333
+Pulp Fiction,Snatch,8,5.1992,1.5387,0.3333
+Pulp Fiction,Spider-Man: Into the Spider-Verse,27,17.7492,1.5212,0.0000
+Pulp Fiction,Spirited Away,6,6.4542,0.9296,0.0000
+Pulp Fiction,Star Wars: Episode IV - A New Hope,34,36.5740,0.9296,0.0000
+Pulp Fiction,Star Wars: Episode V - The Empire Strikes Back,105,102.1921,1.0275,0.0000
+Pulp Fiction,Star Wars: Episode VI - Return of the Jedi,37,19.1834,1.9287,0.0000
+Pulp Fiction,Taare Zameen Par,16,12.3706,1.2934,0.3333
+Pulp Fiction,Terminator 2: Judgment Day,14,15.4185,0.9080,0.0000
+Pulp Fiction,The Dark Knight,382,320.0228,1.1937,0.6667
+Pulp Fiction,The Dark Knight Rises,20,18.1077,1.1045,0.3333
+Pulp Fiction,The Departed,88,68.6660,1.2816,0.6667
+Pulp Fiction,The Godfather,11,5.5578,1.9792,1.0000
+Pulp Fiction,The Godfather: Part II,145,83.7258,1.7318,1.0000
+Pulp Fiction,"The Good, the Bad and the Ugly",78,107.5707,0.7251,0.0000
+Pulp Fiction,The Great Dictator,6,12.0121,0.4995,0.2500
+Pulp Fiction,The Green Mile,22,23.4863,0.9367,0.6667
+Pulp Fiction,The Hunt,19,16.1356,1.1775,0.5000
+Pulp Fiction,The Intouchables,239,184.1252,1.2980,0.2500
+Pulp Fiction,The Lion King,92,91.9729,1.0003,0.2500
+Pulp Fiction,The Lives of Others,29,30.2991,0.9571,0.3333
+Pulp Fiction,The Lord of the Rings,106,96.0965,1.1031,0.2000
+Pulp Fiction,The Lord of the Rings: The Fellowship of the Ring,274,233.9662,1.1711,0.2000
+Pulp Fiction,The Lord of the Rings: The Return of the King,272,229.4841,1.1853,0.2000
+Pulp Fiction,The Lord of the Rings: The Two Towers,53,37.8290,1.4010,0.2000
+Pulp Fiction,The Matrix,7,8.4264,0.8307,0.0000
+Pulp Fiction,The Pianist,163,127.6505,1.2769,0.2500
+Pulp Fiction,The Prestige,26,30.8369,0.8431,0.2500
+Pulp Fiction,The Shawshank Redemption,216,117.0728,1.8450,0.5000
+Pulp Fiction,The Shining,16,12.1913,1.3124,0.3333
+Pulp Fiction,The Silence of the Lambs,267,241.1376,1.1073,0.6667
+Pulp Fiction,The Usual Suspects,45,30.2991,1.4852,0.6667
+Pulp Fiction,The Wolf of Wall Street,20,19.0042,1.0524,0.2500
+Pulp Fiction,Toy Story,42,42.8490,0.9802,0.0000
+Pulp Fiction,Vertigo,10,10.9364,0.9144,0.0000
+Pulp Fiction,WALL·E,12,7.8885,1.5212,0.0000
+Pulp Fiction,Whiplash,190,177.3123,1.0716,0.3333
+Pulp Fiction,Witness for the Prosecution,38,40.8769,0.9296,0.6667
+Pulp Fiction,Your Name,15,12.1913,1.2304,0.2500
+Rear Window,Star Wars: Episode V - The Empire Strikes Back,6,5.1936,1.1553,0.0000
+Rear Window,The Dark Knight,11,16.2642,0.6763,0.0000
+Rear Window,"The Good, the Bad and the Ugly",4,5.4670,0.7317,0.0000
+Rear Window,The Intouchables,11,9.3576,1.1755,0.0000
+Rear Window,The Lord of the Rings: The Fellowship of the Ring,10,11.8907,0.8410,0.0000
+Rear Window,The Lord of the Rings: The Return of the King,15,11.6629,1.2861,0.0000
+Rear Window,The Pianist,11,6.4875,1.6956,0.0000
+Rear Window,The Shawshank Redemption,10,5.9499,1.6807,0.0000
+Rear Window,The Silence of the Lambs,18,12.2551,1.4688,0.2500
+Rear Window,Whiplash,11,9.0114,1.2207,0.0000
+Requiem for a Dream,The Dark Knight,4,8.1321,0.4919,0.3333
+Requiem for a Dream,The Lord of the Rings: The Fellowship of the Ring,5,5.9453,0.8410,0.2500
+Requiem for a Dream,The Lord of the Rings: The Return of the King,6,5.8314,1.0289,0.2500
+Requiem for a Dream,The Silence of the Lambs,13,6.1276,2.1216,0.3333
+Reservoir Dogs,The Dark Knight,14,8.6105,1.6259,0.2500
+Reservoir Dogs,The Lord of the Rings: The Fellowship of the Ring,11,6.2951,1.7474,0.0000
+Reservoir Dogs,The Lord of the Rings: The Return of the King,7,6.1745,1.1337,0.0000
+Reservoir Dogs,The Silence of the Lambs,7,6.4880,1.0789,0.6667
+Saaho,Schindler's List,12,7.5269,1.5943,0.0000
+Saaho,Star Wars: Episode V - The Empire Strikes Back,20,11.3801,1.7574,0.2500
+Saaho,The Dark Knight,35,35.6378,0.9821,0.2500
+Saaho,The Departed,8,7.6467,1.0462,0.2500
+Saaho,The Godfather: Part II,17,9.3237,1.8233,0.0000
+Saaho,"The Good, the Bad and the Ugly",6,11.9791,0.5009,0.0000
+Saaho,The Intouchables,30,20.5042,1.4631,0.0000
+Saaho,The Lion King,24,10.2421,2.3433,0.0000
+Saaho,The Lord of the Rings,25,10.7013,2.3362,0.2000
+Saaho,The Lord of the Rings: The Fellowship of the Ring,51,26.0545,1.9574,0.2000
+Saaho,The Lord of the Rings: The Return of the King,22,25.5554,0.8609,0.2000
+Saaho,The Pianist,20,14.2152,1.4069,0.0000
+Saaho,The Shawshank Redemption,16,13.0373,1.2273,0.0000
+Saaho,The Silence of the Lambs,38,26.8531,1.4151,0.2500
+Saaho,Whiplash,20,19.7455,1.0129,0.0000
+Schindler's List,Se7en,33,12.6290,2.6130,0.2000
+Schindler's List,Seven Samurai,10,8.4362,1.1854,0.2500
+Schindler's List,Spider-Man: Into the Spider-Verse,5,5.0011,0.9998,0.0000
+Schindler's List,Star Wars: Episode IV - A New Hope,9,10.3052,0.8733,0.0000
+Schindler's List,Star Wars: Episode V - The Empire Strikes Back,37,28.7941,1.2850,0.0000
+Schindler's List,Star Wars: Episode VI - Return of the Jedi,10,5.4052,1.8501,0.0000
+Schindler's List,The Dark Knight,172,90.1708,1.9075,0.2000
+Schindler's List,The Dark Knight Rises,11,5.1021,2.1560,0.2500
+Schindler's List,The Departed,40,19.3476,2.0674,0.2000
+Schindler's List,The Godfather: Part II,36,23.5909,1.5260,0.2500
+Schindler's List,"The Good, the Bad and the Ugly",17,30.3095,0.5609,0.0000
+Schindler's List,The Green Mile,7,6.6176,1.0578,0.2000
+Schindler's List,The Intouchables,118,51.8798,2.2745,0.5000
+Schindler's List,The Lion King,52,25.9146,2.0066,0.2000
+Schindler's List,The Lives of Others,13,8.5372,1.5228,0.2500
+Schindler's List,The Lord of the Rings,42,27.0765,1.5512,0.1667
+Schindler's List,The Lord of the Rings: The Fellowship of the Ring,106,65.9232,1.6079,0.1667
+Schindler's List,The Lord of the Rings: The Return of the King,56,64.6603,0.8661,0.1667
+Schindler's List,The Lord of the Rings: The Two Towers,15,10.6589,1.4073,0.1667
+Schindler's List,The Pianist,51,35.9673,1.4180,0.5000
+Schindler's List,The Prestige,16,8.6887,1.8415,0.2000
+Schindler's List,The Shawshank Redemption,47,32.9869,1.4248,0.3333
+Schindler's List,The Silence of the Lambs,86,67.9439,1.2658,0.2000
+Schindler's List,The Usual Suspects,10,8.5372,1.1713,0.2000
+Schindler's List,The Wolf of Wall Street,15,5.3547,2.8013,0.2000
+Schindler's List,Toy Story,16,12.0733,1.3252,0.0000
+Schindler's List,Whiplash,53,49.9602,1.0608,0.2500
+Schindler's List,Witness for the Prosecution,21,11.5176,1.8233,0.2000
+Se7en,Seven Samurai,15,5.5943,2.6813,0.2500
+Se7en,Star Wars: Episode IV - A New Hope,8,6.8337,1.1707,0.0000
+Se7en,Star Wars: Episode V - The Empire Strikes Back,38,19.0942,1.9901,0.0000
+Se7en,The Dark Knight,87,59.7950,1.4550,0.5000
+Se7en,The Departed,15,12.8300,1.1691,0.5000
+Se7en,The Godfather: Part II,28,15.6438,1.7898,0.6667
+Se7en,"The Good, the Bad and the Ugly",17,20.0992,0.8458,0.0000
+Se7en,The Intouchables,56,34.4031,1.6278,0.2000
+Se7en,The Lion King,26,17.1848,1.5130,0.2000
+Se7en,The Lives of Others,10,5.6613,1.7664,0.2500
+Se7en,The Lord of the Rings,23,17.9552,1.2810,0.1667
+Se7en,The Lord of the Rings: The Fellowship of the Ring,60,43.7157,1.3725,0.1667
+Se7en,The Lord of the Rings: The Return of the King,60,42.8782,1.3993,0.1667
+Se7en,The Lord of the Rings: The Two Towers,14,7.0682,1.9807,0.1667
+Se7en,The Pianist,33,23.8510,1.3836,0.2000
+Se7en,The Prestige,14,5.7618,2.4298,0.5000
+Se7en,The Shawshank Redemption,34,21.8746,1.5543,0.3333
+Se7en,The Silence of the Lambs,56,45.0556,1.2429,0.5000
+Se7en,The Usual Suspects,5,5.6613,0.8832,1.0000
+Se7en,Toy Story,16,8.0062,1.9985,0.0000
+Se7en,Whiplash,47,33.1301,1.4186,0.2500
+Se7en,Witness for the Prosecution,11,7.6377,1.4402,1.0000
+Seven Samurai,Star Wars: Episode V - The Empire Strikes Back,16,12.7549,1.2544,0.2500
+Seven Samurai,The Dark Knight,66,39.9431,1.6524,0.6667
+Seven Samurai,The Departed,12,8.5704,1.4002,0.2500
+Seven Samurai,The Godfather: Part II,17,10.4501,1.6268,0.3333
+Seven Samurai,"The Good, the Bad and the Ugly",3,13.4262,0.2234,0.0000
+Seven Samurai,The Intouchables,37,22.9812,1.6100,0.2500
+Seven Samurai,The Lion King,21,11.4794,1.8294,0.2500
+Seven Samurai,The Lord of the Rings,15,11.9941,1.2506,0.5000
+Seven Samurai,The Lord of the Rings: The Fellowship of the Ring,51,29.2021,1.7465,0.5000
+Seven Samurai,The Lord of the Rings: The Return of the King,29,28.6426,1.0125,0.5000
+Seven Samurai,The Pianist,38,15.9325,2.3851,0.2500
+Seven Samurai,The Shawshank Redemption,27,14.6122,1.8478,0.5000
+Seven Samurai,The Silence of the Lambs,40,30.0971,1.3290,0.2500
+Seven Samurai,Toy Story,14,5.3481,2.6177,0.0000
+Seven Samurai,Whiplash,24,22.1309,1.0845,0.3333
+Seven Samurai,Witness for the Prosecution,6,5.1020,1.1760,0.2500
+Snatch,The Dark Knight,11,6.9362,1.5859,0.2500
+Snatch,The Lord of the Rings: The Fellowship of the Ring,11,5.0710,2.1692,0.0000
+Snatch,The Silence of the Lambs,8,5.2265,1.5307,0.2500
+Spider-Man: Into the Spider-Verse,Star Wars: Episode V - The Empire Strikes Back,24,7.5613,3.1741,0.5000
+Spider-Man: Into the Spider-Verse,The Dark Knight,28,23.6788,1.1825,0.2000
+Spider-Man: Into the Spider-Verse,The Departed,8,5.0807,1.5746,0.0000
+Spider-Man: Into the Spider-Verse,The Godfather: Part II,11,6.1950,1.7756,0.0000
+Spider-Man: Into the Spider-Verse,"The Good, the Bad and the Ugly",10,7.9593,1.2564,0.0000
+Spider-Man: Into the Spider-Verse,The Intouchables,19,13.6236,1.3946,0.0000
+Spider-Man: Into the Spider-Verse,The Lion King,7,6.8052,1.0286,0.5000
+Spider-Man: Into the Spider-Verse,The Lord of the Rings,7,7.1103,0.9845,0.4000
+Spider-Man: Into the Spider-Verse,The Lord of the Rings: The Fellowship of the Ring,29,17.3114,1.6752,0.4000
+Spider-Man: Into the Spider-Verse,The Lord of the Rings: The Return of the King,19,16.9798,1.1190,0.4000
+Spider-Man: Into the Spider-Verse,The Pianist,12,9.4450,1.2705,0.0000
+Spider-Man: Into the Spider-Verse,The Shawshank Redemption,11,8.6623,1.2699,0.0000
+Spider-Man: Into the Spider-Verse,The Silence of the Lambs,18,17.8420,1.0089,0.0000
+Spider-Man: Into the Spider-Verse,Whiplash,20,13.1195,1.5244,0.0000
+Spirited Away,The Dark Knight,16,8.6105,1.8582,0.0000
+Spirited Away,The Lord of the Rings: The Fellowship of the Ring,7,6.2951,1.1120,0.1667
+Spirited Away,The Lord of the Rings: The Return of the King,9,6.1745,1.4576,0.1667
+Spirited Away,The Silence of the Lambs,11,6.4880,1.6954,0.0000
+Star Wars: Episode IV - A New Hope,Star Wars: Episode V - The Empire Strikes Back,17,15.5809,1.0911,1.0000
+Star Wars: Episode IV - A New Hope,The Dark Knight,42,48.7927,0.8608,0.2000
+Star Wars: Episode IV - A New Hope,The Departed,5,10.4692,0.4776,0.0000
+Star Wars: Episode IV - A New Hope,The Godfather: Part II,11,12.7654,0.8617,0.0000
+Star Wars: Episode IV - A New Hope,"The Good, the Bad and the Ugly",5,16.4009,0.3049,0.0000
+Star Wars: Episode IV - A New Hope,The Intouchables,25,28.0729,0.8905,0.0000
+Star Wars: Episode IV - A New Hope,The Lion King,12,14.0228,0.8558,0.2000
+Star Wars: Episode IV - A New Hope,The Lord of the Rings,14,14.6515,0.9555,0.7500
+Star Wars: Episode IV - A New Hope,The Lord of the Rings: The Fellowship of the Ring,29,35.6720,0.8130,0.7500
+Star Wars: Episode IV - A New Hope,The Lord of the Rings: The Return of the King,38,34.9886,1.0861,0.7500
+Star Wars: Episode IV - A New Hope,The Lord of the Rings: The Two Towers,5,5.7677,0.8669,0.7500
+Star Wars: Episode IV - A New Hope,The Pianist,27,19.4624,1.3873,0.0000
+Star Wars: Episode IV - A New Hope,The Shawshank Redemption,16,17.8497,0.8964,0.0000
+Star Wars: Episode IV - A New Hope,The Silence of the Lambs,35,36.7654,0.9520,0.0000
+Star Wars: Episode IV - A New Hope,Toy Story,11,6.5330,1.6838,0.2000
+Star Wars: Episode IV - A New Hope,Whiplash,29,27.0342,1.0727,0.0000
+Star Wars: Episode IV - A New Hope,Witness for the Prosecution,7,6.2323,1.1232,0.0000
+Star Wars: Episode V - The Empire Strikes Back,Star Wars: Episode VI - Return of the Jedi,16,8.1723,1.9578,1.0000
+Star Wars: Episode V - The Empire Strikes Back,Taare Zameen Par,11,5.2700,2.0873,0.0000
+Star Wars: Episode V - The Empire Strikes Back,Terminator 2: Judgment Day,12,6.5684,1.8269,0.2500
+Star Wars: Episode V - The Empire Strikes Back,The Dark Knight,205,136.3326,1.5037,0.2000
+Star Wars: Episode V - The Empire Strikes Back,The Dark Knight Rises,10,7.7141,1.2963,0.2500
+Star Wars: Episode V - The Empire Strikes Back,The Departed,53,29.2523,1.8118,0.0000
+Star Wars: Episode V - The Empire Strikes Back,The Godfather: Part II,62,35.6680,1.7383,0.0000
+Star Wars: Episode V - The Empire Strikes Back,"The Good, the Bad and the Ugly",38,45.8261,0.8292,0.0000
+Star Wars: Episode V - The Empire Strikes Back,The Great Dictator,4,5.1172,0.7817,0.0000
+Star Wars: Episode V - The Empire Strikes Back,The Green Mile,12,10.0054,1.1994,0.2000
+Star Wars: Episode V - The Empire Strikes Back,The Hunt,12,6.8739,1.7457,0.0000
+Star Wars: Episode V - The Empire Strikes Back,The Intouchables,109,78.4390,1.3896,0.0000
+Star Wars: Episode V - The Empire Strikes Back,The Lion King,59,39.1813,1.5058,0.2000
+Star Wars: Episode V - The Empire Strikes Back,The Lives of Others,17,12.9077,1.3170,0.0000
+Star Wars: Episode V - The Empire Strikes Back,The Lord of the Rings,61,40.9380,1.4901,0.7500
+Star Wars: Episode V - The Empire Strikes Back,The Lord of the Rings: The Fellowship of the Ring,142,99.6717,1.4247,0.7500
+Star Wars: Episode V - The Empire Strikes Back,The Lord of the Rings: The Return of the King,112,97.7623,1.1456,0.7500
+Star Wars: Episode V - The Empire Strikes Back,The Lord of the Rings: The Two Towers,35,16.1155,2.1718,0.7500
+Star Wars: Episode V - The Empire Strikes Back,The Pianist,68,54.3803,1.2505,0.0000
+Star Wars: Episode V - The Empire Strikes Back,The Prestige,20,13.1368,1.5224,0.0000
+Star Wars: Episode V - The Empire Strikes Back,The Shawshank Redemption,77,49.8740,1.5439,0.0000
+Star Wars: Episode V - The Empire Strikes Back,The Shining,5,5.1936,0.9627,0.0000
+Star Wars: Episode V - The Empire Strikes Back,The Silence of the Lambs,143,102.7268,1.3920,0.0000
+Star Wars: Episode V - The Empire Strikes Back,The Usual Suspects,20,12.9077,1.5495,0.0000
+Star Wars: Episode V - The Empire Strikes Back,The Wolf of Wall Street,10,8.0959,1.2352,0.0000
+Star Wars: Episode V - The Empire Strikes Back,Toy Story,18,18.2541,0.9861,0.2000
+Star Wars: Episode V - The Empire Strikes Back,Whiplash,93,75.5366,1.2312,0.0000
+Star Wars: Episode V - The Empire Strikes Back,Witness for the Prosecution,24,17.4139,1.3782,0.0000
+Star Wars: Episode V - The Empire Strikes Back,Your Name,3,5.1936,0.5776,0.2000
+Star Wars: Episode VI - Return of the Jedi,The Dark Knight,40,25.5923,1.5630,0.2000
+Star Wars: Episode VI - Return of the Jedi,The Departed,7,5.4912,1.2748,0.0000
+Star Wars: Episode VI - Return of the Jedi,The Godfather: Part II,15,6.6956,2.2403,0.0000
+Star Wars: Episode VI - Return of the Jedi,"The Good, the Bad and the Ugly",6,8.6024,0.6975,0.0000
+Star Wars: Episode VI - Return of the Jedi,The Intouchables,32,14.7245,2.1732,0.0000
+Star Wars: Episode VI - Return of the Jedi,The Lion King,10,7.3551,1.3596,0.2000
+Star Wars: Episode VI - Return of the Jedi,The Lord of the Rings,15,7.6848,1.9519,0.7500
+Star Wars: Episode VI - Return of the Jedi,The Lord of the Rings: The Fellowship of the Ring,34,18.7103,1.8172,0.7500
+Star Wars: Episode VI - Return of the Jedi,The Lord of the Rings: The Return of the King,10,18.3519,0.5449,0.7500
+Star Wars: Episode VI - Return of the Jedi,The Pianist,18,10.2082,1.7633,0.0000
+Star Wars: Episode VI - Return of the Jedi,The Shawshank Redemption,17,9.3623,1.8158,0.0000
+Star Wars: Episode VI - Return of the Jedi,The Silence of the Lambs,27,19.2838,1.4001,0.0000
+Star Wars: Episode VI - Return of the Jedi,Whiplash,22,14.1797,1.5515,0.0000
+Taare Zameen Par,The Dark Knight,27,16.5034,1.6360,0.2500
+Taare Zameen Par,"The Good, the Bad and the Ugly",6,5.5474,1.0816,0.0000
+Taare Zameen Par,The Intouchables,13,9.4952,1.3691,0.2500
+Taare Zameen Par,The Lord of the Rings: The Fellowship of the Ring,26,12.0655,2.1549,0.2000
+Taare Zameen Par,The Lord of the Rings: The Return of the King,9,11.8344,0.7605,0.2000
+Taare Zameen Par,The Pianist,11,6.5829,1.6710,0.2500
+Taare Zameen Par,The Shawshank Redemption,7,6.0374,1.1594,0.5000
+Taare Zameen Par,The Silence of the Lambs,18,12.4353,1.4475,0.2500
+Taare Zameen Par,Whiplash,13,9.1439,1.4217,0.3333
+Terminator 2: Judgment Day,The Dark Knight,27,20.5695,1.3126,0.2500
+Terminator 2: Judgment Day,The Godfather: Part II,8,5.3815,1.4866,0.0000
+Terminator 2: Judgment Day,"The Good, the Bad and the Ugly",3,6.9141,0.4339,0.0000
+Terminator 2: Judgment Day,The Intouchables,15,11.8347,1.2675,0.0000
+Terminator 2: Judgment Day,The Lion King,2,5.9116,0.3383,0.0000
+Terminator 2: Judgment Day,The Lord of the Rings,8,6.1766,1.2952,0.2000
+Terminator 2: Judgment Day,The Lord of the Rings: The Fellowship of the Ring,18,15.0382,1.1970,0.2000
+Terminator 2: Judgment Day,The Lord of the Rings: The Return of the King,14,14.7501,0.9491,0.2000
+Terminator 2: Judgment Day,The Pianist,5,8.2047,0.6094,0.0000
+Terminator 2: Judgment Day,The Shawshank Redemption,12,7.5249,1.5947,0.0000
+Terminator 2: Judgment Day,The Silence of the Lambs,20,15.4991,1.2904,0.0000
+Terminator 2: Judgment Day,Whiplash,8,11.3968,0.7020,0.0000
+The Dark Knight,The Dark Knight Rises,37,24.1572,1.5316,0.6667
+The Dark Knight,The Departed,151,91.6059,1.6484,0.5000
+The Dark Knight,The Godfather,13,7.4146,1.7533,0.6667
+The Dark Knight,The Godfather: Part II,143,111.6970,1.2802,0.6667
+The Dark Knight,"The Good, the Bad and the Ugly",56,143.5080,0.3902,0.0000
+The Dark Knight,The Great Dictator,20,16.0251,1.2480,0.2000
+The Dark Knight,The Green Mile,44,31.3326,1.4043,0.5000
+The Dark Knight,The Hunt,21,21.5262,0.9756,0.3333
+The Dark Knight,The Intouchables,383,245.6378,1.5592,0.2000
+The Dark Knight,The Lion King,183,122.6993,1.4915,0.2000
+The Dark Knight,The Lives of Others,70,40.4214,1.7318,0.2500
+The Dark Knight,The Lord of the Rings,177,128.2005,1.3807,0.4000
+The Dark Knight,The Lord of the Rings: The Fellowship of the Ring,447,312.1298,1.4321,0.4000
+The Dark Knight,The Lord of the Rings: The Return of the King,253,306.1503,0.8264,0.4000
+The Dark Knight,The Lord of the Rings: The Two Towers,82,50.4670,1.6248,0.4000
+The Dark Knight,The Matrix,13,11.2415,1.1564,0.2500
+The Dark Knight,The Pianist,253,170.2961,1.4856,0.2000
+The Dark Knight,The Prestige,55,41.1390,1.3369,0.2000
+The Dark Knight,The Shawshank Redemption,183,156.1845,1.1717,0.3333
+The Dark Knight,The Shining,24,16.2642,1.4756,0.2500
+The Dark Knight,The Silence of the Lambs,448,321.6970,1.3926,0.5000
+The Dark Knight,The Usual Suspects,62,40.4214,1.5338,0.5000
+The Dark Knight,The Wolf of Wall Street,43,25.3531,1.6960,0.2000
+The Dark Knight,Toy Story,72,57.1640,1.2595,0.0000
+The Dark Knight,Vertigo,17,14.5900,1.1652,0.0000
+The Dark Knight,WALL·E,18,10.5239,1.7104,0.0000
+The Dark Knight,Whiplash,233,236.5490,0.9850,0.2500
+The Dark Knight,Witness for the Prosecution,72,54.5330,1.3203,0.5000
+The Dark Knight,Your Name,14,16.2642,0.8608,0.2000
+The Dark Knight Rises,The Departed,7,5.1833,1.3505,0.2500
+The Dark Knight Rises,The Godfather: Part II,10,6.3201,1.5823,0.3333
+The Dark Knight Rises,"The Good, the Bad and the Ugly",5,8.1201,0.6158,0.0000
+The Dark Knight Rises,The Intouchables,20,13.8988,1.4390,0.2500
+The Dark Knight Rises,The Lion King,12,6.9427,1.7284,0.2500
+The Dark Knight Rises,The Lord of the Rings,13,7.2539,1.7921,0.5000
+The Dark Knight Rises,The Lord of the Rings: The Fellowship of the Ring,23,17.6611,1.3023,0.5000
+The Dark Knight Rises,The Lord of the Rings: The Return of the King,20,17.3228,1.1545,0.5000
+The Dark Knight Rises,The Pianist,14,9.6358,1.4529,0.2500
+The Dark Knight Rises,The Shawshank Redemption,16,8.8373,1.8105,0.5000
+The Dark Knight Rises,The Silence of the Lambs,18,18.2025,0.9889,0.2500
+The Dark Knight Rises,Whiplash,24,13.3846,1.7931,0.3333
+The Departed,The Godfather: Part II,43,23.9664,1.7942,0.6667
+The Departed,"The Good, the Bad and the Ugly",16,30.7919,0.5196,0.0000
+The Departed,The Green Mile,12,6.7229,1.7849,0.5000
+The Departed,The Intouchables,90,52.7055,1.7076,0.2000
+The Departed,The Lion King,50,26.3271,1.8992,0.2000
+The Departed,The Lives of Others,21,8.6731,2.4213,0.6667
+The Departed,The Lord of the Rings,45,27.5074,1.6359,0.1667
+The Departed,The Lord of the Rings: The Fellowship of the Ring,119,66.9724,1.7769,0.1667
+The Departed,The Lord of the Rings: The Return of the King,59,65.6894,0.8982,0.1667
+The Departed,The Lord of the Rings: The Two Towers,17,10.8285,1.5699,0.1667
+The Departed,The Pianist,59,36.5397,1.6147,0.2000
+The Departed,The Prestige,20,8.8270,2.2658,0.2000
+The Departed,The Shawshank Redemption,43,33.5119,1.2831,0.3333
+The Departed,The Silence of the Lambs,116,69.0252,1.6805,1.0000
+The Departed,The Usual Suspects,10,8.6731,1.1530,0.5000
+The Departed,The Wolf of Wall Street,11,5.4399,2.0221,0.2000
+The Departed,Toy Story,18,12.2654,1.4675,0.0000
+The Departed,Whiplash,53,50.7553,1.0442,0.2500
+The Departed,Witness for the Prosecution,22,11.7009,1.8802,0.5000
+The Godfather,The Lord of the Rings: The Fellowship of the Ring,11,5.4207,2.0292,0.2000
+The Godfather,The Lord of the Rings: The Return of the King,2,5.3169,0.3762,0.2000
+The Godfather,The Silence of the Lambs,6,5.5869,1.0739,0.6667
+The Godfather: Part II,"The Good, the Bad and the Ugly",20,37.5452,0.5327,0.0000
+The Godfather: Part II,The Green Mile,4,8.1974,0.4880,0.6667
+The Godfather: Part II,The Hunt,9,5.6318,1.5981,0.5000
+The Godfather: Part II,The Intouchables,90,64.2649,1.4005,0.2500
+The Godfather: Part II,The Lion King,49,32.1012,1.5264,0.2500
+The Godfather: Part II,The Lives of Others,11,10.5752,1.0402,0.3333
+The Godfather: Part II,The Lord of the Rings,48,33.5404,1.4311,0.2000
+The Godfather: Part II,The Lord of the Rings: The Fellowship of the Ring,123,81.6609,1.5062,0.2000
+The Godfather: Part II,The Lord of the Rings: The Return of the King,80,80.0965,0.9988,0.2000
+The Godfather: Part II,The Lord of the Rings: The Two Towers,22,13.2034,1.6662,0.2000
+The Godfather: Part II,The Pianist,72,44.5537,1.6160,0.2500
+The Godfather: Part II,The Prestige,14,10.7630,1.3008,0.2500
+The Godfather: Part II,The Shawshank Redemption,80,40.8617,1.9578,0.5000
+The Godfather: Part II,The Silence of the Lambs,95,84.1639,1.1288,0.6667
+The Godfather: Part II,The Usual Suspects,17,10.5752,1.6075,0.6667
+The Godfather: Part II,The Wolf of Wall Street,7,6.6330,1.0553,0.2500
+The Godfather: Part II,Toy Story,15,14.9555,1.0030,0.0000
+The Godfather: Part II,Whiplash,89,61.8870,1.4381,0.3333
+The Godfather: Part II,Witness for the Prosecution,24,14.2672,1.6822,0.6667
+"The Good, the Bad and the Ugly",The Great Dictator,4,5.3866,0.7426,0.0000
+"The Good, the Bad and the Ugly",The Green Mile,3,10.5320,0.2848,0.0000
+"The Good, the Bad and the Ugly",The Hunt,3,7.2357,0.4146,0.0000
+"The Good, the Bad and the Ugly",The Intouchables,37,82.5673,0.4481,0.0000
+"The Good, the Bad and the Ugly",The Lion King,22,41.2435,0.5334,0.0000
+"The Good, the Bad and the Ugly",The Lives of Others,7,13.5870,0.5152,0.0000
+"The Good, the Bad and the Ugly",The Lord of the Rings,31,43.0926,0.7194,0.0000
+"The Good, the Bad and the Ugly",The Lord of the Rings: The Fellowship of the Ring,60,104.9176,0.5719,0.0000
+"The Good, the Bad and the Ugly",The Lord of the Rings: The Return of the King,100,102.9077,0.9717,0.0000
+"The Good, the Bad and the Ugly",The Lord of the Rings: The Two Towers,13,16.9637,0.7663,0.0000
+"The Good, the Bad and the Ugly",The Pianist,39,57.2424,0.6813,0.0000
+"The Good, the Bad and the Ugly",The Prestige,11,13.8282,0.7955,0.0000
+"The Good, the Bad and the Ugly",The Shawshank Redemption,42,52.4990,0.8000,0.0000
+"The Good, the Bad and the Ugly",The Shining,1,5.4670,0.1829,0.0000
+"The Good, the Bad and the Ugly",The Silence of the Lambs,82,108.1335,0.7583,0.0000
+"The Good, the Bad and the Ugly",The Usual Suspects,3,13.5870,0.2208,0.0000
+"The Good, the Bad and the Ugly",The Wolf of Wall Street,5,8.5220,0.5867,0.0000
+"The Good, the Bad and the Ugly",Toy Story,7,19.2148,0.3643,0.0000
+"The Good, the Bad and the Ugly",Whiplash,90,79.5123,1.1319,0.0000
+"The Good, the Bad and the Ugly",Witness for the Prosecution,17,18.3304,0.9274,0.0000
+"The Good, the Bad and the Ugly",Your Name,3,5.4670,0.5487,0.0000
+The Great Dictator,The Intouchables,7,9.2200,0.7592,0.5000
+The Great Dictator,The Lord of the Rings: The Fellowship of the Ring,9,11.7158,0.7682,0.1667
+The Great Dictator,The Lord of the Rings: The Return of the King,18,11.4914,1.5664,0.1667
+The Great Dictator,The Pianist,5,6.3921,0.7822,0.5000
+The Great Dictator,The Shawshank Redemption,4,5.8624,0.6823,0.3333
+The Great Dictator,The Silence of the Lambs,15,12.0749,1.2422,0.2000
+The Great Dictator,Whiplash,15,8.8789,1.6894,0.2500
+The Green Mile,The Intouchables,25,18.0272,1.3868,0.2000
+The Green Mile,The Lion King,15,9.0048,1.6658,0.2000
+The Green Mile,The Lord of the Rings,15,9.4085,1.5943,0.4000
+The Green Mile,The Lord of the Rings: The Fellowship of the Ring,30,22.9070,1.3096,0.4000
+The Green Mile,The Lord of the Rings: The Return of the King,19,22.4682,0.8456,0.4000
+The Green Mile,The Pianist,17,12.4979,1.3602,0.2000
+The Green Mile,The Shawshank Redemption,7,11.4623,0.6107,0.3333
+The Green Mile,The Silence of the Lambs,27,23.6091,1.1436,0.5000
+The Green Mile,Whiplash,22,17.3602,1.2673,0.2500
+The Hunt,The Intouchables,19,12.3851,1.5341,0.3333
+The Hunt,The Lion King,6,6.1865,0.9699,0.3333
+The Hunt,The Lord of the Rings,11,6.4639,1.7018,0.2500
+The Hunt,The Lord of the Rings: The Fellowship of the Ring,17,15.7376,1.0802,0.2500
+The Hunt,The Lord of the Rings: The Return of the King,17,15.4362,1.1013,0.2500
+The Hunt,The Pianist,12,8.5864,1.3976,0.3333
+The Hunt,The Shawshank Redemption,11,7.8748,1.3969,1.0000
+The Hunt,The Silence of the Lambs,15,16.2200,0.9248,0.3333
+The Hunt,Whiplash,18,11.9268,1.5092,0.5000
+The Intouchables,The Lion King,111,70.5951,1.5723,0.2000
+The Intouchables,The Lives of Others,29,23.2565,1.2470,0.2500
+The Intouchables,The Lord of the Rings,138,73.7602,1.8709,0.1667
+The Intouchables,The Lord of the Rings: The Fellowship of the Ring,284,179.5839,1.5814,0.1667
+The Intouchables,The Lord of the Rings: The Return of the King,181,176.1436,1.0276,0.1667
+The Intouchables,The Lord of the Rings: The Two Towers,31,29.0362,1.0676,0.1667
+The Intouchables,The Matrix,9,6.4678,1.3915,0.0000
+The Intouchables,The Pianist,135,97.9799,1.3778,0.5000
+The Intouchables,The Prestige,31,23.6693,1.3097,0.2000
+The Intouchables,The Shawshank Redemption,139,89.8608,1.5468,0.3333
+The Intouchables,The Shining,11,9.3576,1.1755,0.2500
+The Intouchables,The Silence of the Lambs,273,185.0884,1.4750,0.2000
+The Intouchables,The Usual Suspects,37,23.2565,1.5910,0.2000
+The Intouchables,The Wolf of Wall Street,22,14.5869,1.5082,0.5000
+The Intouchables,Toy Story,39,32.8893,1.1858,0.2000
+The Intouchables,Vertigo,9,8.3943,1.0722,0.0000
+The Intouchables,WALL·E,12,6.0549,1.9819,0.0000
+The Intouchables,Whiplash,139,136.0985,1.0213,0.2500
+The Intouchables,Witness for the Prosecution,47,31.3756,1.4980,0.2000
+The Intouchables,Your Name,11,9.3576,1.1755,0.2000
+The Lion King,The Lives of Others,24,11.6169,2.0660,0.2500
+The Lion King,The Lord of the Rings,84,36.8442,2.2799,0.4000
+The Lion King,The Lord of the Rings: The Fellowship of the Ring,157,89.7045,1.7502,0.4000
+The Lion King,The Lord of the Rings: The Return of the King,90,87.9861,1.0229,0.4000
+The Lion King,The Lord of the Rings: The Two Towers,18,14.5040,1.2410,0.4000
+The Lion King,The Pianist,74,48.9422,1.5120,0.2000
+The Lion King,The Prestige,16,11.8231,1.3533,0.2000
+The Lion King,The Shawshank Redemption,62,44.8866,1.3813,0.3333
+The Lion King,The Silence of the Lambs,115,92.4541,1.2439,0.2000
+The Lion King,The Usual Suspects,17,11.6169,1.4634,0.2000
+The Lion King,The Wolf of Wall Street,12,7.2863,1.6469,0.0000
+The Lion King,Toy Story,17,16.4286,1.0348,0.5000
+The Lion King,Whiplash,92,67.9830,1.3533,0.2500
+The Lion King,Witness for the Prosecution,27,15.6725,1.7228,0.2000
+The Lives of Others,The Lord of the Rings,17,12.1377,1.4006,0.2000
+The Lives of Others,The Lord of the Rings: The Fellowship of the Ring,46,29.5518,1.5566,0.2000
+The Lives of Others,The Lord of the Rings: The Return of the King,32,28.9857,1.1040,0.2000
+The Lives of Others,The Pianist,16,16.1233,0.9924,0.2500
+The Lives of Others,The Shawshank Redemption,23,14.7872,1.5554,0.5000
+The Lives of Others,The Silence of the Lambs,37,30.4576,1.2148,0.6667
+The Lives of Others,Toy Story,6,5.4122,1.1086,0.0000
+The Lives of Others,Whiplash,28,22.3960,1.2502,0.3333
+The Lives of Others,Witness for the Prosecution,14,5.1631,2.7116,0.2500
+The Lord of the Rings,The Lord of the Rings: The Fellowship of the Ring,159,93.7264,1.6964,1.0000
+The Lord of the Rings,The Lord of the Rings: The Return of the King,75,91.9309,0.8158,1.0000
+The Lord of the Rings,The Lord of the Rings: The Two Towers,15,15.1542,0.9898,1.0000
+The Lord of the Rings,The Pianist,79,51.1365,1.5449,0.1667
+The Lord of the Rings,The Prestige,26,12.3532,2.1047,0.1667
+The Lord of the Rings,The Shawshank Redemption,66,46.8991,1.4073,0.2500
+The Lord of the Rings,The Silence of the Lambs,152,96.5992,1.5735,0.1667
+The Lord of the Rings,The Usual Suspects,15,12.1377,1.2358,0.1667
+The Lord of the Rings,The Wolf of Wall Street,12,7.6130,1.5762,0.0000
+The Lord of the Rings,Toy Story,20,17.1652,1.1651,0.1667
+The Lord of the Rings,Whiplash,86,71.0310,1.2107,0.2000
+The Lord of the Rings,Witness for the Prosecution,27,16.3752,1.6488,0.1667
+The Lord of the Rings: The Fellowship of the Ring,The Lord of the Rings: The Return of the King,207,223.8242,0.9248,1.0000
+The Lord of the Rings: The Fellowship of the Ring,The Lord of the Rings: The Two Towers,77,36.8960,2.0869,1.0000
+The Lord of the Rings: The Fellowship of the Ring,The Matrix,6,8.2185,0.7301,0.2000
+The Lord of the Rings: The Fellowship of the Ring,The Pianist,189,124.5022,1.5180,0.1667
+The Lord of the Rings: The Fellowship of the Ring,The Prestige,43,30.0764,1.4297,0.1667
+The Lord of the Rings: The Fellowship of the Ring,The Shawshank Redemption,161,114.1853,1.4100,0.2500
+The Lord of the Rings: The Fellowship of the Ring,The Shining,17,11.8907,1.4297,0.2000
+The Lord of the Rings: The Fellowship of the Ring,The Silence of the Lambs,330,235.1903,1.4031,0.1667
+The Lord of the Rings: The Fellowship of the Ring,The Usual Suspects,58,29.5518,1.9627,0.1667
+The Lord of the Rings: The Fellowship of the Ring,The Wolf of Wall Street,47,18.5354,2.5357,0.0000
+The Lord of the Rings: The Fellowship of the Ring,Toy Story,52,41.7922,1.2443,0.1667
+The Lord of the Rings: The Fellowship of the Ring,Vertigo,16,10.6666,1.5000,0.0000
+The Lord of the Rings: The Fellowship of the Ring,WALL·E,18,7.6940,2.3395,0.1667
+The Lord of the Rings: The Fellowship of the Ring,Whiplash,199,172.9392,1.1507,0.2000
+The Lord of the Rings: The Fellowship of the Ring,Witness for the Prosecution,56,39.8687,1.4046,0.1667
+The Lord of the Rings: The Fellowship of the Ring,Your Name,15,11.8907,1.2615,0.4000
+The Lord of the Rings: The Return of the King,The Lord of the Rings: The Two Towers,40,36.1892,1.1053,1.0000
+The Lord of the Rings: The Return of the King,The Matrix,10,8.0611,1.2405,0.2000
+The Lord of the Rings: The Return of the King,The Pianist,151,122.1171,1.2365,0.1667
+The Lord of the Rings: The Return of the King,The Prestige,30,29.5002,1.0169,0.1667
+The Lord of the Rings: The Return of the King,The Shawshank Redemption,165,111.9979,1.4732,0.2500
+The Lord of the Rings: The Return of the King,The Shining,16,11.6629,1.3719,0.2000
+The Lord of the Rings: The Return of the King,The Silence of the Lambs,273,230.6847,1.1834,0.1667
+The Lord of the Rings: The Return of the King,The Usual Suspects,28,28.9857,0.9660,0.1667
+The Lord of the Rings: The Return of the King,The Wolf of Wall Street,17,18.1804,0.9351,0.0000
+The Lord of the Rings: The Return of the King,Toy Story,44,40.9916,1.0734,0.1667
+The Lord of the Rings: The Return of the King,Vertigo,9,10.4623,0.8602,0.0000
+The Lord of the Rings: The Return of the King,WALL·E,8,7.5466,1.0601,0.1667
+The Lord of the Rings: The Return of the King,Whiplash,214,169.6262,1.2616,0.2000
+The Lord of the Rings: The Return of the King,Witness for the Prosecution,53,39.1049,1.3553,0.1667
+The Lord of the Rings: The Return of the King,Your Name,15,11.6629,1.2861,0.4000
+The Lord of the Rings: The Two Towers,The Pianist,26,20.1302,1.2916,0.1667
+The Lord of the Rings: The Two Towers,The Shawshank Redemption,28,18.4621,1.5166,0.2500
+The Lord of the Rings: The Two Towers,The Silence of the Lambs,51,38.0269,1.3412,0.1667
+The Lord of the Rings: The Two Towers,Toy Story,7,6.7572,1.0359,0.1667
+The Lord of the Rings: The Two Towers,Whiplash,35,27.9618,1.2517,0.2000
+The Lord of the Rings: The Two Towers,Witness for the Prosecution,13,6.4462,2.0167,0.1667
+The Matrix,The Silence of the Lambs,9,8.4705,1.0625,0.0000
+The Matrix,Whiplash,9,6.2285,1.4450,0.0000
+The Pianist,The Prestige,28,16.4095,1.7063,0.2000
+The Pianist,The Shawshank Redemption,78,62.2988,1.2520,0.3333
+The Pianist,The Shining,9,6.4875,1.3873,0.2500
+The Pianist,The Silence of the Lambs,169,128.3184,1.3170,0.2000
+The Pianist,The Usual Suspects,31,16.1233,1.9227,0.2000
+The Pianist,The Wolf of Wall Street,10,10.1128,0.9888,0.2000
+The Pianist,Toy Story,39,22.8016,1.7104,0.0000
+The Pianist,Vertigo,11,5.8196,1.8902,0.0000
+The Pianist,Whiplash,123,94.3545,1.3036,0.2500
+The Pianist,Witness for the Prosecution,37,21.7521,1.7010,0.2000
+The Pianist,Your Name,6,6.4875,0.9249,0.2000
+The Prestige,The Shawshank Redemption,20,15.0497,1.3289,0.3333
+The Prestige,The Silence of the Lambs,54,30.9983,1.7420,0.2000
+The Prestige,Toy Story,6,5.5082,1.0893,0.0000
+The Prestige,Whiplash,31,22.7935,1.3600,0.2500
+The Prestige,Witness for the Prosecution,16,5.2547,3.0449,0.5000
+The Shawshank Redemption,The Shining,5,5.9499,0.8404,0.5000
+The Shawshank Redemption,The Silence of the Lambs,137,117.6852,1.1641,0.3333
+The Shawshank Redemption,The Usual Suspects,31,14.7872,2.0964,0.3333
+The Shawshank Redemption,The Wolf of Wall Street,8,9.2748,0.8626,0.0000
+The Shawshank Redemption,Toy Story,25,20.9121,1.1955,0.0000
+The Shawshank Redemption,Vertigo,8,5.3374,1.4989,0.0000
+The Shawshank Redemption,Whiplash,131,86.5358,1.5138,0.5000
+The Shawshank Redemption,Witness for the Prosecution,25,19.9496,1.2532,0.3333
+The Shawshank Redemption,Your Name,9,5.9499,1.5126,0.3333
+The Shining,The Silence of the Lambs,13,12.2551,1.0608,0.2500
+The Shining,Whiplash,14,9.0114,1.5536,0.3333
+The Silence of the Lambs,The Usual Suspects,44,30.4576,1.4446,0.5000
+The Silence of the Lambs,The Wolf of Wall Street,40,19.1036,2.0938,0.2000
+The Silence of the Lambs,Toy Story,42,43.0732,0.9751,0.0000
+The Silence of the Lambs,Vertigo,12,10.9936,1.0915,0.2000
+The Silence of the Lambs,WALL·E,13,7.9298,1.6394,0.0000
+The Silence of the Lambs,Whiplash,197,178.2400,1.1053,0.2500
+The Silence of the Lambs,Witness for the Prosecution,46,41.0907,1.1195,0.5000
+The Silence of the Lambs,Your Name,16,12.2551,1.3056,0.2000
+The Usual Suspects,Toy Story,11,5.4122,2.0325,0.0000
+The Usual Suspects,Whiplash,27,22.3960,1.2056,0.2500
+The Usual Suspects,Witness for the Prosecution,8,5.1631,1.5495,1.0000
+The Wolf of Wall Street,Whiplash,19,14.0472,1.3526,0.0000
+Toy Story,Whiplash,48,31.6724,1.5155,0.0000
+Toy Story,Witness for the Prosecution,15,7.3016,2.0543,0.0000
+Vertigo,Whiplash,10,8.0837,1.2371,0.0000
+WALL·E,Whiplash,6,5.8309,1.0290,0.0000
+Whiplash,Witness for the Prosecution,47,30.2147,1.5555,0.2500
+Whiplash,Your Name,23,9.0114,2.5523,0.2500

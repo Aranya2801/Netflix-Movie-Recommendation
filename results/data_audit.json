@@ -1,0 +1,33 @@
+{
+  "raw_rows": 7466,
+  "raw_distinct_tokens": 118,
+  "sessions_after_cleaning": 7463,
+  "titles_after_cleaning": 111,
+  "interactions": 29198,
+  "tokens_changed_by_cleaning": 20,
+  "duplicate_titles_removed_within_session": 61,
+  "mean_session_length": 3.912367680557417,
+  "median_session_length": 3.0,
+  "single_title_sessions_pct": 23.288221894680426,
+  "density_pct": 3.5246555680697447,
+  "top10_share_of_interactions_pct": 38.46838824577026,
+  "gini_item_popularity": 0.5725919768662422,
+  "top5_titles": {
+    "The Dark Knight": 1785,
+    "The Silence of the Lambs": 1345,
+    "Pulp Fiction": 1338,
+    "The Lord of the Rings: The Fellowship of the Ring": 1305,
+    "The Lord of the Rings: The Return of the King": 1280
+  },
+  "pairs_tested": 2117,
+  "spearman_genre_vs_lift": {
+    "rho": 0.059768509963810036,
+    "p": 0.005944336150388532
+  },
+  "franchise_pairs": {
+    "n": 8,
+    "median_lift": 1.617,
+    "median_lift_all_pairs": 1.3007569344156167,
+    "mannwhitney_p_greater": 0.0754133180532136
+  }
+}
