@@ -1,5 +1,7 @@
 # Netflix Movie Recommendation
 
+[![tests](https://github.com/Aranya2801/Netflix-Movie-Recommendation/actions/workflows/ci.yml/badge.svg)](https://github.com/Aranya2801/Netflix-Movie-Recommendation/actions/workflows/ci.yml)
+
 Session-based recommendation on a small viewing log (7.5k sessions, 111 titles). I compare nine models under one leave-one-out protocol, with tuning on a separate validation split and five random splits. Along the way I found that the dataset is very likely a relabelled grocery-basket dataset, not real viewing data.
 
 The full write-up is in **[docs/report.md](docs/report.md)**.
