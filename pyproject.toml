@@ -1,0 +1,21 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "netflix-rec"
+version = "0.3.0"
+description = "Session-based title recommendation: data audit + baseline comparison"
+authors = [{ name = "Aranya Ghosh" }]
+requires-python = ">=3.10"
+dependencies = ["numpy>=1.26", "scipy>=1.11", "pandas>=2.1", "openpyxl>=3.1"]
+
+[project.optional-dependencies]
+app = ["streamlit>=1.40", "matplotlib>=3.8"]
+dev = ["pytest>=8.0", "matplotlib>=3.8"]
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
